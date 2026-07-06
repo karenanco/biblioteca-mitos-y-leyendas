@@ -1,0 +1,613 @@
+/* ======================================================================
+   Treehouse Mystical Library — Custom Styles
+   A dark, mystical treehouse bookshelf aesthetic
+   ====================================================================== */
+
+/* ==============================
+   1. TREEHOUSE ATMOSPHERE
+   ============================== */
+
+/* Wood wall texture — vertical grain stripes */
+.treehouse-bg {
+  background-color: #0f0a08;
+  background-image:
+    /* Vertical wood grain stripes */
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 2px,
+      rgba(26, 20, 16, 0.6) 2px,
+      rgba(26, 20, 16, 0.6) 3px,
+      transparent 3px,
+      transparent 8px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 15px,
+      rgba(44, 32, 24, 0.15) 15px,
+      rgba(44, 32, 24, 0.15) 16px,
+      transparent 16px,
+      transparent 30px
+    ),
+    /* Horizontal grain knots */
+    radial-gradient(
+      ellipse at 20% 30%,
+      rgba(61, 43, 31, 0.2) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 70% 60%,
+      rgba(61, 43, 31, 0.15) 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 45% 80%,
+      rgba(61, 43, 31, 0.1) 0%,
+      transparent 35%
+    );
+}
+
+/* Warm lantern glow from above */
+.treehouse-glow {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background:
+    /* Central warm glow — lantern light */
+    radial-gradient(
+      ellipse 70% 50% at 50% 15%,
+      rgba(180, 150, 58, 0.08) 0%,
+      rgba(180, 150, 58, 0.04) 30%,
+      transparent 65%
+    ),
+    /* Vignette darkness at edges */
+    radial-gradient(
+      ellipse 80% 75% at 50% 50%,
+      transparent 40%,
+      rgba(15, 10, 8, 0.7) 85%,
+      rgba(15, 10, 8, 0.95) 100%
+    );
+}
+
+/* Subtle leaf/branch shadows at edges */
+.treehouse-leaves {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.treehouse-leaves::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  left: -20px;
+  width: 200px;
+  height: 200px;
+  background:
+    radial-gradient(circle at 30% 30%,
+      rgba(26, 58, 42, 0.3) 0%,
+      transparent 70%);
+  filter: blur(8px);
+}
+
+.treehouse-leaves::after {
+  content: '';
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  width: 250px;
+  height: 250px;
+  background:
+    radial-gradient(circle at 60% 70%,
+      rgba(26, 58, 42, 0.25) 0%,
+      transparent 70%);
+  filter: blur(10px);
+}
+
+/* ==============================
+   2. WOODEN SIGN HEADER
+   ============================== */
+
+.wooden-sign {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    #2c2018 0%,
+    #3d2b1f 30%,
+    #2c2018 60%,
+    #1a1410 100%
+  );
+  border: 1px solid rgba(180, 150, 58, 0.2);
+  box-shadow:
+    0 4px 15px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(180, 150, 58, 0.1);
+}
+
+.wooden-sign::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px,
+      transparent 3px,
+      rgba(0, 0, 0, 0.08) 3px,
+      rgba(0, 0, 0, 0.08) 4px,
+      transparent 4px,
+      transparent 8px
+    );
+  pointer-events: none;
+}
+
+/* Hanging rope effect */
+.wooden-sign .rope-knot {
+  display: inline-block;
+  width: 4px;
+  height: 16px;
+  background: linear-gradient(180deg, #8a7030, #5a4a2a);
+  border-radius: 2px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.3);
+}
+
+/* ==============================
+   3. BOOKSPINE STYLES
+   ============================== */
+
+.book {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  border-radius: 3px 3px 2px 2px;
+  transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  cursor: pointer;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.book::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0,0,0,0.15) 0%,
+    transparent 20%,
+    transparent 80%,
+    rgba(255,255,255,0.05) 100%
+  );
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* Spine highlight line (like real book spines have) */
+.book::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 2px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 1px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.book:hover::before {
+  opacity: 1;
+}
+
+/* Book hover: tilt forward */
+.book:hover {
+  transform: translateY(-8px) rotateX(8deg) scale(1.05);
+  z-index: 10;
+  box-shadow:
+    0 8px 25px rgba(0,0,0,0.5),
+    0 4px 10px rgba(180, 150, 58, 0.15),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+}
+
+/* Book hover glow */
+.book-hover-glow {
+  position: absolute;
+  inset: -2px;
+  border-radius: 5px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  box-shadow:
+    0 0 15px rgba(180, 150, 58, 0.2),
+    inset 0 0 15px rgba(180, 150, 58, 0.05);
+}
+
+.book:hover .book-hover-glow {
+  opacity: 1;
+}
+
+/* Book spine: vertical text */
+.book-spine-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  font-family: 'Courier New', monospace;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: 100%;
+  padding: 6px 0;
+}
+
+/* Flag on book spine */
+.book-flag {
+  width: 32px;
+  height: 20px;
+  object-fit: cover;
+  border-radius: 1px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+  flex-shrink: 0;
+}
+
+/* Myth count indicator on book bottom */
+.book-myth-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 9px;
+  color: rgba(255,255,255,0.6);
+  flex-shrink: 0;
+}
+
+.book-myth-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: 0 0 3px rgba(255,255,255,0.2);
+}
+
+/* ==============================
+   4. SHELF STYLES
+   ============================== */
+
+.shelf {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    #3d2b1f 0%,
+    #2c2018 3px,
+    #3d2b1f 4px,
+    #4a3424 40%,
+    #3d2b1f 70%,
+    #2c2018 100%
+  );
+  border-radius: 2px;
+  box-shadow:
+    0 3px 8px rgba(0,0,0,0.4),
+    inset 0 1px 0 rgba(180, 150, 58, 0.08);
+  height: 12px;
+  margin-top: -2px;
+  position: relative;
+  z-index: 5;
+}
+
+/* Wood grain on shelf */
+.shelf::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0px,
+      transparent 20px,
+      rgba(0,0,0,0.06) 20px,
+      rgba(0,0,0,0.06) 21px,
+      transparent 21px,
+      transparent 40px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0px,
+      transparent 1px,
+      rgba(0,0,0,0.04) 1px,
+      rgba(0,0,0,0.04) 2px,
+      transparent 2px,
+      transparent 6px
+    );
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* Shadow under shelf */
+.shelf-shadow {
+  height: 8px;
+  background: linear-gradient(180deg, rgba(0,0,0,0.3), transparent);
+  margin-top: -2px;
+  position: relative;
+  z-index: 4;
+}
+
+/* Decorative shelf label */
+.shelf-label {
+  position: relative;
+  display: inline-block;
+  padding: 6px 24px;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #d4b060;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  background: linear-gradient(180deg, #2c2018, #1a1410);
+  border: 1px solid rgba(180, 150, 58, 0.2);
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.shelf-label::before,
+.shelf-label::after {
+  content: '✦';
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.6rem;
+  color: rgba(180, 150, 58, 0.4);
+}
+
+.shelf-label::before { left: 8px; }
+.shelf-label::after { right: 8px; }
+
+/* ==============================
+   5. BOOKSHELF FRAME
+   ============================== */
+
+.bookshelf-frame {
+  position: relative;
+  border: 2px solid rgba(61, 43, 31, 0.6);
+  border-radius: 8px;
+  padding: 20px 16px;
+  background: linear-gradient(
+    180deg,
+    rgba(26, 20, 16, 0.5) 0%,
+    transparent 20px,
+    transparent calc(100% - 20px),
+    rgba(26, 20, 16, 0.5) 100%
+  );
+  box-shadow:
+    inset 0 0 30px rgba(0,0,0,0.3),
+    0 8px 32px rgba(0,0,0,0.5);
+}
+
+/* Ornate corner decorations */
+.bookshelf-frame .corner {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: rgba(180, 150, 58, 0.25);
+  border-style: solid;
+}
+
+.bookshelf-frame .corner-tl {
+  top: 4px; left: 4px;
+  border-width: 2px 0 0 2px;
+  border-radius: 4px 0 0 0;
+}
+
+.bookshelf-frame .corner-tr {
+  top: 4px; right: 4px;
+  border-width: 2px 2px 0 0;
+  border-radius: 0 4px 0 0;
+}
+
+.bookshelf-frame .corner-bl {
+  bottom: 4px; left: 4px;
+  border-width: 0 0 2px 2px;
+  border-radius: 0 0 0 4px;
+}
+
+.bookshelf-frame .corner-br {
+  bottom: 4px; right: 4px;
+  border-width: 0 2px 2px 0;
+  border-radius: 0 0 4px 0;
+}
+
+/* ==============================
+   6. ORNAMENTAL BOOK PAGE (detalle)
+   ============================== */
+
+.book-page {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    #f5f0e8 0%,
+    #f0e8d8 30%,
+    #f5f0e8 60%,
+    #ede4d0 100%
+  );
+  border-radius: 8px;
+  box-shadow:
+    0 2px 4px rgba(0,0,0,0.1),
+    0 8px 24px rgba(0,0,0,0.15),
+    inset 0 0 30px rgba(180, 150, 58, 0.05);
+}
+
+/* Aged page edge effect */
+.book-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(180, 150, 58, 0.15);
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    inset 2px 2px 8px rgba(139, 119, 70, 0.1),
+    inset -2px -2px 8px rgba(139, 119, 70, 0.05);
+}
+
+/* Page corner fold effect */
+.book-page-corner {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 30px;
+  height: 30px;
+  background: linear-gradient(225deg, #e8dcc8 40%, #d4c8b0 50%, transparent 52%);
+  border-bottom-right-radius: 8px;
+  pointer-events: none;
+}
+
+/* ==============================
+   7. SVG ILLUSTRATION FRAME
+   ============================== */
+
+.myth-illustration {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+}
+
+.myth-illustration svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Center flourish divider */
+.flourish-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.flourish-divider::before,
+.flourish-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(180, 150, 58, 0.3),
+    transparent
+  );
+}
+
+/* ==============================
+   8. LANDING PAGE PORTALS
+   ============================== */
+
+.portal-card {
+  position: relative;
+  background: linear-gradient(180deg, #1a1410, #2c2018);
+  border: 1px solid rgba(180, 150, 58, 0.15);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.portal-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(180, 150, 58, 0.05), transparent 70%);
+  pointer-events: none;
+}
+
+.portal-card:hover {
+  border-color: rgba(180, 150, 58, 0.4);
+  box-shadow:
+    0 0 20px rgba(180, 150, 58, 0.1),
+    0 8px 30px rgba(0,0,0,0.4);
+  transform: translateY(-4px);
+}
+
+/* Portal icon glow on hover */
+.portal-card:hover .portal-icon {
+  filter: drop-shadow(0 0 8px rgba(180, 150, 58, 0.4));
+}
+
+/* ==============================
+   9. FOOTER STYLES
+   ============================== */
+
+.treehouse-footer {
+  background: linear-gradient(180deg, #0f0a08 0%, #1a1410 100%);
+  border-top: 1px solid rgba(180, 150, 58, 0.1);
+  position: relative;
+}
+
+.treehouse-footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(180, 150, 58, 0.3), transparent);
+}
+
+/* ==============================
+   10. RESPONSIVE ADJUSTMENTS
+   ============================== */
+
+@media (max-width: 640px) {
+  .book-spine-text {
+    font-size: 0.5rem !important;
+    letter-spacing: 0.03em;
+  }
+  .book-flag {
+    width: 22px;
+    height: 14px;
+  }
+  .myth-illustration {
+    width: 80px;
+    height: 80px;
+  }
+  .shelf-label {
+    font-size: 0.85rem;
+    padding: 4px 16px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1024px) {
+  .book-spine-text {
+    font-size: 0.55rem !important;
+  }
+  .book-flag {
+    width: 26px;
+    height: 16px;
+  }
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .book:hover,
+  .portal-card:hover {
+    transform: none;
+  }
+  .book::before,
+  .book-hover-glow {
+    transition: none;
+  }
+}

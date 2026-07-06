@@ -1,40 +1,132 @@
 {% extends "base.html" %}
 {% load static %}
 
-{% block title %}Inicio - Biblioteca de Mitos y Leyendas del Mundo{% endblock %}
+{% block title %}Inicio — Biblioteca de Mitos y Leyendas del Mundo{% endblock %}
 
 {% block content %}
-<div class="text-center py-12">
-    <h1 class="text-4xl font-bold text-amber-900 mb-4">
-        Bienvenido a la Biblioteca de Mitos y Leyendas
-    </h1>
-    <p class="text-lg text-stone-600 max-w-2xl mx-auto">
-        Explora los mitos, leyendas y tradiciones de <strong>{{ continents|length }} continentes</strong>
-        organizados por todo el mundo. Descubre las historias que han dado forma
-        a las culturas del mundo.
-    </p>
-    <a href="{% url 'biblioteca_home' %}"
-       class="mt-8 inline-block bg-amber-700 hover:bg-amber-600 text-white font-semibold py-3 px-8 rounded-lg transition-colors shadow-md hover:shadow-lg">
-        📖 Explorar Biblioteca
-    </a>
-</div>
+<!-- ========================================================================
+     LANDING PAGE — Treehouse Entrance
+     ======================================================================== -->
 
-<!-- Continent Grid -->
-<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 mt-8">
-    {% for continent in continents %}
-    <a href="{% url 'biblioteca_home' %}#{{ continent.get_nombre_display|slugify }}"
-       class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all hover:-translate-y-1 p-6 text-center border border-stone-200 group block">
-        <div class="text-5xl mb-3 group-hover:scale-110 transition-transform">
-          {% if continent.nombre == 'AF' %}🌍{% elif continent.nombre == 'AS' %}🌏{% elif continent.nombre == 'EU' %}🌍{% elif continent.nombre == 'AM' %}🌎{% elif continent.nombre == 'OC' %}🌏{% else %}🗺️{% endif %}
+<!-- Hero Section -->
+<section class="relative text-center py-12 md:py-20">
+    <!-- Compass/globe decorative background element -->
+    <div class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden" aria-hidden="true">
+        <div class="w-72 h-72 md:w-96 md:h-96 rounded-full border border-tree-gold-dim/10"
+             style="box-shadow: 0 0 60px rgba(180,150,58,0.05), inset 0 0 60px rgba(180,150,58,0.03);">
         </div>
-        <h2 class="text-xl font-semibold text-amber-800">{{ continent.get_nombre_display }}</h2>
-        <p class="text-stone-500 text-sm mt-1">{{ continent.pais_count }} países</p>
-    </a>
-    {% empty %}
-    <div class="col-span-full text-center py-12 text-stone-400">
-        <p class="text-xl">🌍</p>
-        <p class="mt-2">Explora nuestros continentes próximamente...</p>
+        <div class="absolute w-48 h-48 md:w-64 md:h-64 rounded-full border border-tree-gold-dim/5"></div>
+        <div class="absolute w-32 h-32 md:w-48 md:h-48 rounded-full border border-tree-gold-dim/8"></div>
     </div>
-    {% endfor %}
+
+    <div class="relative z-10">
+        <!-- Decorative flourishes -->
+        <div class="flex items-center justify-center gap-4 mb-6 text-tree-gold-dim/40" aria-hidden="true">
+            <span class="text-xs">❧</span>
+            <span class="h-px w-16 bg-gradient-to-r from-transparent to-tree-gold-dim/30"></span>
+            <span class="text-xs">✦</span>
+            <span class="h-px w-16 bg-gradient-to-l from-transparent to-tree-gold-dim/30"></span>
+            <span class="text-xs">❧</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-tree-gold-warm
+                   tracking-tight leading-tight drop-shadow-lg">
+            Mitos y Leyendas<br>
+            <span class="text-2xl sm:text-3xl md:text-4xl text-tree-cream-dim font-normal italic">
+                del Mundo
+            </span>
+        </h1>
+
+        <p class="mt-6 text-tree-cream-dim max-w-xl mx-auto leading-relaxed text-sm md:text-base">
+            Explora los mitos, leyendas y tradiciones de
+            <strong class="text-tree-gold-warm">{{ continents|length }} continentes</strong>
+            organizados por todo el mundo. Descubre las historias que han dado forma
+            a las culturas del mundo.
+        </p>
+
+        <!-- CTA Button -->
+        <a href="{% url 'biblioteca_home' %}"
+           class="mt-8 inline-flex items-center gap-3 bg-tree-wood-light hover:bg-tree-shelf
+                  text-tree-gold-warm font-serif font-semibold py-3 px-8 rounded-lg
+                  transition-all duration-300 shadow-lg hover:shadow-xl
+                  border border-tree-gold-dim/20 hover:border-tree-gold/40
+                  group">
+            <span class="text-lg" aria-hidden="true">&#x1F4D6;</span>
+            <span>Explorar Biblioteca</span>
+            <span class="text-tree-gold-dim group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
+        </a>
+    </div>
+</section>
+
+<!-- ========================================================================
+     CONTINENT PORTALS
+     ======================================================================== -->
+<section class="mt-12 md:mt-16">
+    <div class="flex items-center gap-4 mb-10">
+        <div class="h-px flex-1 bg-gradient-to-r from-transparent via-tree-gold-dim/20 to-transparent"></div>
+        <h2 class="text-xs uppercase tracking-[0.25em] text-tree-cream-dark font-medium">
+            Continentes
+        </h2>
+        <div class="h-px flex-1 bg-gradient-to-l from-transparent via-tree-gold-dim/20 to-transparent"></div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-4 md:gap-6">
+        {% for continent in continents %}
+        <a href="{% url 'biblioteca_home' %}#{{ continent.get_nombre_display|slugify }}"
+           class="portal-card group block p-5 md:p-6 text-center">
+            <!-- Portal icon with glow -->
+            <div class="portal-icon text-4xl md:text-5xl mb-4 transition-all duration-300">
+                {% if continent.nombre == 'AF' %}
+                <span aria-hidden="true">🌍</span>
+                {% elif continent.nombre == 'AS' %}
+                <span aria-hidden="true">🌏</span>
+                {% elif continent.nombre == 'EU' %}
+                <span aria-hidden="true">🌍</span>
+                {% elif continent.nombre == 'AM' %}
+                <span aria-hidden="true">🌎</span>
+                {% elif continent.nombre == 'OC' %}
+                <span aria-hidden="true">🌏</span>
+                {% else %}
+                <span aria-hidden="true">🗺️</span>
+                {% endif %}
+            </div>
+
+            <h3 class="font-serif text-tree-gold-warm font-bold text-lg group-hover:text-tree-gold transition-colors">
+                {{ continent.get_nombre_display }}
+            </h3>
+
+            <div class="mt-2 inline-flex items-center gap-1.5 text-xs text-tree-cream-dark">
+                <span class="w-1.5 h-1.5 rounded-full bg-tree-gold-dim/40"></span>
+                <span>{{ continent.pais_count }} país{{ continent.pais_count|pluralize:'es' }}</span>
+            </div>
+
+            <!-- Mystical hover line -->
+            <div class="mt-4 h-px bg-gradient-to-r from-transparent via-tree-gold-dim/0 via-tree-gold-dim/30 group-hover:via-tree-gold/50 to-transparent
+                        transition-all duration-500"></div>
+
+            <span class="mt-3 inline-block text-xs text-tree-cream-dark/40 group-hover:text-tree-gold-dim/70 transition-colors font-mono tracking-wider" aria-hidden="true">
+                &#x27F6; explorar
+            </span>
+        </a>
+        {% empty %}
+        <div class="col-span-full text-center py-16">
+            <div class="text-5xl mb-4 text-tree-cream-dark" aria-hidden="true">🌍</div>
+            <p class="text-tree-cream-dim italic font-serif">Explora nuestros continentes próximamente...</p>
+        </div>
+        {% endfor %}
+    </div>
+</section>
+
+<!-- ========================================================================
+     BOTTOM DECORATIVE DIVIDER
+     ======================================================================== -->
+<div class="mt-16 text-center text-tree-cream-dark/20 font-serif text-sm" aria-hidden="true">
+    <div class="flex items-center justify-center gap-3">
+        <span class="text-xs">❧</span>
+        <span class="w-12 h-px bg-tree-gold-dim/15"></span>
+        <span class="text-xs">✦</span>
+        <span class="w-12 h-px bg-tree-gold-dim/15"></span>
+        <span class="text-xs">❧</span>
+    </div>
 </div>
 {% endblock %}

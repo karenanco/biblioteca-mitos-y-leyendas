@@ -6,36 +6,113 @@
     <title>{% block title %}Biblioteca de Mitos y Leyendas del Mundo{% endblock %}</title>
     {% load static %}
     <link rel="icon" type="image/x-icon" href="{% static 'favicon.ico' %}">
+
+    <!-- Google Fonts: Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
     <!-- Tailwind CSS via CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              tree: {
+                bg: '#0f0a08',
+                wood: '#1a1410',
+                'wood-light': '#2c2018',
+                shelf: '#3d2b1f',
+                forest: '#0a1f14',
+                moss: '#1a3a2a',
+                gold: '#b8963a',
+                'gold-dim': '#8a7030',
+                'gold-warm': '#d4b060',
+                cream: '#e8dcc8',
+                'cream-dim': '#a89880',
+                'cream-dark': '#6a5d4d',
+              }
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'Georgia', 'serif'],
+            },
+          }
+        }
+      }
+    </script>
+
+    <!-- Treehouse custom CSS -->
+    <link rel="stylesheet" href="{% static 'mitos/css/treehouse.css' %}">
+
     {% block extra_head %}{% endblock %}
 </head>
-<body class="bg-stone-50 text-stone-900 min-h-screen flex flex-col">
-    <!-- Header -->
-    <header class="bg-amber-800 text-white shadow-lg">
-        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
-            <a href="{% url 'biblioteca_home' %}" class="text-2xl font-bold tracking-tight hover:text-amber-200 transition">
-                📚 Mitos y Leyendas
+<body class="treehouse-bg text-tree-cream min-h-screen flex flex-col relative">
+
+    <!-- Treehouse atmospheric layers (fixed background) -->
+    <!-- Warm candle glow from above -->
+    <div class="treehouse-glow candle-glow" aria-hidden="true"></div>
+    <!-- Subtle leaf shadows at edges -->
+    <div class="treehouse-leaves" aria-hidden="true"></div>
+
+    <!-- ==============================
+         HEADER — Wooden Sign
+         ============================== -->
+    <header class="wooden-sign relative z-10">
+        <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+            <!-- Left rope knot -->
+            <span class="rope-knot hidden sm:block" aria-hidden="true"></span>
+
+            <a href="{% url 'biblioteca_home' %}"
+               class="text-xl sm:text-2xl font-serif font-bold text-tree-gold-warm tracking-wide hover:text-tree-gold transition-colors drop-shadow-lg"
+               aria-label="Mitos y Leyendas — Biblioteca">
+                <span class="inline-block mr-2 text-tree-gold-dim" aria-hidden="true">&#x1F4D6;</span>
+                Mitos y Leyendas
             </a>
-            <nav class="space-x-6 text-sm font-medium">
-                <a href="{% url 'home' %}" class="hover:text-amber-200 transition">Inicio</a>
-                <a href="{% url 'biblioteca_home' %}" class="hover:text-amber-200 transition">Biblioteca</a>
+
+            <nav class="flex items-center gap-5 text-sm font-medium" aria-label="Navegación principal">
+                <a href="{% url 'home' %}"
+                   class="text-tree-cream-dim hover:text-tree-gold-warm transition-colors tracking-wider uppercase text-xs">
+                    Inicio
+                </a>
+                <span class="text-tree-gold-dim/40" aria-hidden="true">✦</span>
+                <a href="{% url 'biblioteca_home' %}"
+                   class="text-tree-cream-dim hover:text-tree-gold-warm transition-colors tracking-wider uppercase text-xs">
+                    Biblioteca
+                </a>
             </nav>
+
+            <!-- Right rope knot -->
+            <span class="rope-knot hidden sm:block" aria-hidden="true"></span>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <main class="container mx-auto px-4 py-8 flex-grow">
+    <!-- ==============================
+         MAIN CONTENT
+         ============================== -->
+    <main class="relative z-10 flex-grow container mx-auto px-4 py-8">
         {% block content %}{% endblock %}
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-amber-900 text-amber-100 text-sm">
-        <div class="container mx-auto px-4 py-6 text-center">
+    <!-- ==============================
+         FOOTER
+         ============================== -->
+    <footer class="treehouse-footer relative z-10 text-tree-cream-dark text-sm">
+        <div class="container mx-auto px-4 py-8 text-center">
+            <div class="mb-3 text-tree-gold-dim/40 text-xs" aria-hidden="true">
+                ✦ ✦ ✦
+            </div>
             <p>&copy; {% now "Y" %} Biblioteca de Mitos y Leyendas del Mundo</p>
-            <p class="mt-1 text-amber-300/70">Un recorrido por las tradiciones y relatos de 195 países.</p>
+            <p class="mt-2 text-tree-cream-dark/60 italic font-serif text-xs">
+                Un recorrido por las tradiciones y relatos de 195 países
+            </p>
         </div>
     </footer>
+
+    <!-- Treehouse JS interactivity -->
+    <script src="{% static 'mitos/js/treehouse.js' %}"></script>
 
     {% block extra_scripts %}{% endblock %}
 </body>
