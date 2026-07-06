@@ -1,0 +1,7946 @@
+[
+  {
+    "model": "mitos.continente",
+    "pk": 1,
+    "fields": {
+      "nombre": "AF"
+    }
+  },
+  {
+    "model": "mitos.continente",
+    "pk": 2,
+    "fields": {
+      "nombre": "AS"
+    }
+  },
+  {
+    "model": "mitos.continente",
+    "pk": 3,
+    "fields": {
+      "nombre": "EU"
+    }
+  },
+  {
+    "model": "mitos.continente",
+    "pk": 4,
+    "fields": {
+      "nombre": "AM"
+    }
+  },
+  {
+    "model": "mitos.continente",
+    "pk": 5,
+    "fields": {
+      "nombre": "OC"
+    }
+  },
+  {
+    "model": "mitos.continente",
+    "pk": 6,
+    "fields": {
+      "nombre": "OT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 7,
+    "fields": {
+      "nombre": "Angola",
+      "continente": 1,
+      "codigo_iso": "AGO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 11,
+    "fields": {
+      "nombre": "Argelia",
+      "continente": 1,
+      "codigo_iso": "DZA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 15,
+    "fields": {
+      "nombre": "Benín",
+      "continente": 1,
+      "codigo_iso": "BEN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 19,
+    "fields": {
+      "nombre": "Botsuana",
+      "continente": 1,
+      "codigo_iso": "BWA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 23,
+    "fields": {
+      "nombre": "Burkina Faso",
+      "continente": 1,
+      "codigo_iso": "BFA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 27,
+    "fields": {
+      "nombre": "Burundi",
+      "continente": 1,
+      "codigo_iso": "BDI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 31,
+    "fields": {
+      "nombre": "Cabo Verde",
+      "continente": 1,
+      "codigo_iso": "CPV"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 35,
+    "fields": {
+      "nombre": "Camerún",
+      "continente": 1,
+      "codigo_iso": "CMR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 39,
+    "fields": {
+      "nombre": "Chad",
+      "continente": 1,
+      "codigo_iso": "TCD"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 43,
+    "fields": {
+      "nombre": "Comoras",
+      "continente": 1,
+      "codigo_iso": "COM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 47,
+    "fields": {
+      "nombre": "Costa de Marfil",
+      "continente": 1,
+      "codigo_iso": "CIV"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 51,
+    "fields": {
+      "nombre": "Egipto",
+      "continente": 1,
+      "codigo_iso": "EGY"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 57,
+    "fields": {
+      "nombre": "Eritrea",
+      "continente": 1,
+      "codigo_iso": "ERI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 61,
+    "fields": {
+      "nombre": "Esuatini",
+      "continente": 1,
+      "codigo_iso": "SWZ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 65,
+    "fields": {
+      "nombre": "Etiopía",
+      "continente": 1,
+      "codigo_iso": "ETH"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 70,
+    "fields": {
+      "nombre": "Gabón",
+      "continente": 1,
+      "codigo_iso": "GAB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 74,
+    "fields": {
+      "nombre": "Gambia",
+      "continente": 1,
+      "codigo_iso": "GMB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 78,
+    "fields": {
+      "nombre": "Ghana",
+      "continente": 1,
+      "codigo_iso": "GHA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 83,
+    "fields": {
+      "nombre": "Guinea",
+      "continente": 1,
+      "codigo_iso": "GIN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 87,
+    "fields": {
+      "nombre": "Guinea-Bisáu",
+      "continente": 1,
+      "codigo_iso": "GNB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 91,
+    "fields": {
+      "nombre": "Guinea Ecuatorial",
+      "continente": 1,
+      "codigo_iso": "GNQ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 95,
+    "fields": {
+      "nombre": "Kenia",
+      "continente": 1,
+      "codigo_iso": "KEN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 99,
+    "fields": {
+      "nombre": "Lesoto",
+      "continente": 1,
+      "codigo_iso": "LSO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 103,
+    "fields": {
+      "nombre": "Liberia",
+      "continente": 1,
+      "codigo_iso": "LBR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 107,
+    "fields": {
+      "nombre": "Libia",
+      "continente": 1,
+      "codigo_iso": "LBY"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 111,
+    "fields": {
+      "nombre": "Madagascar",
+      "continente": 1,
+      "codigo_iso": "MDG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 115,
+    "fields": {
+      "nombre": "Malaui",
+      "continente": 1,
+      "codigo_iso": "MWI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 119,
+    "fields": {
+      "nombre": "Malí",
+      "continente": 1,
+      "codigo_iso": "MLI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 123,
+    "fields": {
+      "nombre": "Marruecos",
+      "continente": 1,
+      "codigo_iso": "MAR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 128,
+    "fields": {
+      "nombre": "Mauricio",
+      "continente": 1,
+      "codigo_iso": "MUS"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 132,
+    "fields": {
+      "nombre": "Mauritania",
+      "continente": 1,
+      "codigo_iso": "MRT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 136,
+    "fields": {
+      "nombre": "Mozambique",
+      "continente": 1,
+      "codigo_iso": "MOZ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 140,
+    "fields": {
+      "nombre": "Namibia",
+      "continente": 1,
+      "codigo_iso": "NAM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 144,
+    "fields": {
+      "nombre": "Níger",
+      "continente": 1,
+      "codigo_iso": "NER"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 148,
+    "fields": {
+      "nombre": "Nigeria",
+      "continente": 1,
+      "codigo_iso": "NGA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 153,
+    "fields": {
+      "nombre": "República Centroafricana",
+      "continente": 1,
+      "codigo_iso": "CAF"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 157,
+    "fields": {
+      "nombre": "República del Congo",
+      "continente": 1,
+      "codigo_iso": "COG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 161,
+    "fields": {
+      "nombre": "República Democrática del Congo",
+      "continente": 1,
+      "codigo_iso": "COD"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 166,
+    "fields": {
+      "nombre": "Ruanda",
+      "continente": 1,
+      "codigo_iso": "RWA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 170,
+    "fields": {
+      "nombre": "Santo Tomé y Príncipe",
+      "continente": 1,
+      "codigo_iso": "STP"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 174,
+    "fields": {
+      "nombre": "Senegal",
+      "continente": 1,
+      "codigo_iso": "SEN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 178,
+    "fields": {
+      "nombre": "Seychelles",
+      "continente": 1,
+      "codigo_iso": "SYC"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 182,
+    "fields": {
+      "nombre": "Sierra Leona",
+      "continente": 1,
+      "codigo_iso": "SLE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 186,
+    "fields": {
+      "nombre": "Somalia",
+      "continente": 1,
+      "codigo_iso": "SOM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 190,
+    "fields": {
+      "nombre": "Sudáfrica",
+      "continente": 1,
+      "codigo_iso": "ZAF"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 196,
+    "fields": {
+      "nombre": "Sudán",
+      "continente": 1,
+      "codigo_iso": "SDN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 200,
+    "fields": {
+      "nombre": "Sudán del Sur",
+      "continente": 1,
+      "codigo_iso": "SSD"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 204,
+    "fields": {
+      "nombre": "Tanzania",
+      "continente": 1,
+      "codigo_iso": "TZA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 209,
+    "fields": {
+      "nombre": "Togo",
+      "continente": 1,
+      "codigo_iso": "TGO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 213,
+    "fields": {
+      "nombre": "Uganda",
+      "continente": 1,
+      "codigo_iso": "UGA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 217,
+    "fields": {
+      "nombre": "Yibuti",
+      "continente": 1,
+      "codigo_iso": "DJI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 221,
+    "fields": {
+      "nombre": "Zambia",
+      "continente": 1,
+      "codigo_iso": "ZMB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 225,
+    "fields": {
+      "nombre": "Zimbabue",
+      "continente": 1,
+      "codigo_iso": "ZWE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 230,
+    "fields": {
+      "nombre": "Afganistán",
+      "continente": 2,
+      "codigo_iso": "AFG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 234,
+    "fields": {
+      "nombre": "Arabia Saudita",
+      "continente": 2,
+      "codigo_iso": "SAU"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 239,
+    "fields": {
+      "nombre": "Armenia",
+      "continente": 2,
+      "codigo_iso": "ARM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 243,
+    "fields": {
+      "nombre": "Azerbaiyán",
+      "continente": 2,
+      "codigo_iso": "AZE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 247,
+    "fields": {
+      "nombre": "Bangladés",
+      "continente": 2,
+      "codigo_iso": "BGD"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 251,
+    "fields": {
+      "nombre": "Baréin",
+      "continente": 2,
+      "codigo_iso": "BHR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 254,
+    "fields": {
+      "nombre": "Birmania",
+      "continente": 2,
+      "codigo_iso": "MMR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 258,
+    "fields": {
+      "nombre": "Brunéi",
+      "continente": 2,
+      "codigo_iso": "BRN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 262,
+    "fields": {
+      "nombre": "Bután",
+      "continente": 2,
+      "codigo_iso": "BTN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 266,
+    "fields": {
+      "nombre": "Camboya",
+      "continente": 2,
+      "codigo_iso": "KHM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 270,
+    "fields": {
+      "nombre": "Catar",
+      "continente": 2,
+      "codigo_iso": "QAT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 274,
+    "fields": {
+      "nombre": "China",
+      "continente": 2,
+      "codigo_iso": "CHN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 280,
+    "fields": {
+      "nombre": "Corea del Norte",
+      "continente": 2,
+      "codigo_iso": "PRK"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 284,
+    "fields": {
+      "nombre": "Corea del Sur",
+      "continente": 2,
+      "codigo_iso": "KOR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 290,
+    "fields": {
+      "nombre": "Emiratos Árabes Unidos",
+      "continente": 2,
+      "codigo_iso": "ARE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 294,
+    "fields": {
+      "nombre": "Filipinas",
+      "continente": 2,
+      "codigo_iso": "PHL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 300,
+    "fields": {
+      "nombre": "India",
+      "continente": 2,
+      "codigo_iso": "IND"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 306,
+    "fields": {
+      "nombre": "Indonesia",
+      "continente": 2,
+      "codigo_iso": "IDN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 312,
+    "fields": {
+      "nombre": "Irak",
+      "continente": 2,
+      "codigo_iso": "IRQ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 317,
+    "fields": {
+      "nombre": "Irán",
+      "continente": 2,
+      "codigo_iso": "IRN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 322,
+    "fields": {
+      "nombre": "Japón",
+      "continente": 2,
+      "codigo_iso": "JPN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 328,
+    "fields": {
+      "nombre": "Jordania",
+      "continente": 2,
+      "codigo_iso": "JOR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 332,
+    "fields": {
+      "nombre": "Kazajistán",
+      "continente": 2,
+      "codigo_iso": "KAZ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 336,
+    "fields": {
+      "nombre": "Kirguistán",
+      "continente": 2,
+      "codigo_iso": "KGZ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 340,
+    "fields": {
+      "nombre": "Kuwait",
+      "continente": 2,
+      "codigo_iso": "KWT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 344,
+    "fields": {
+      "nombre": "Laos",
+      "continente": 2,
+      "codigo_iso": "LAO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 348,
+    "fields": {
+      "nombre": "Líbano",
+      "continente": 2,
+      "codigo_iso": "LBN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 352,
+    "fields": {
+      "nombre": "Malasia",
+      "continente": 2,
+      "codigo_iso": "MYS"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 358,
+    "fields": {
+      "nombre": "Maldivas",
+      "continente": 2,
+      "codigo_iso": "MDV"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 362,
+    "fields": {
+      "nombre": "Mongolia",
+      "continente": 2,
+      "codigo_iso": "MNG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 366,
+    "fields": {
+      "nombre": "Nepal",
+      "continente": 2,
+      "codigo_iso": "NPL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 371,
+    "fields": {
+      "nombre": "Omán",
+      "continente": 2,
+      "codigo_iso": "OMN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 375,
+    "fields": {
+      "nombre": "Pakistán",
+      "continente": 2,
+      "codigo_iso": "PAK"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 380,
+    "fields": {
+      "nombre": "Singapur",
+      "continente": 2,
+      "codigo_iso": "SGP"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 385,
+    "fields": {
+      "nombre": "Siria",
+      "continente": 2,
+      "codigo_iso": "SYR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 389,
+    "fields": {
+      "nombre": "Sri Lanka",
+      "continente": 2,
+      "codigo_iso": "LKA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 394,
+    "fields": {
+      "nombre": "Tailandia",
+      "continente": 2,
+      "codigo_iso": "THA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 400,
+    "fields": {
+      "nombre": "Tayikistán",
+      "continente": 2,
+      "codigo_iso": "TJK"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 404,
+    "fields": {
+      "nombre": "Timor Oriental",
+      "continente": 2,
+      "codigo_iso": "TLS"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 408,
+    "fields": {
+      "nombre": "Turkmenistán",
+      "continente": 2,
+      "codigo_iso": "TKM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 412,
+    "fields": {
+      "nombre": "Turquía",
+      "continente": 2,
+      "codigo_iso": "TUR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 418,
+    "fields": {
+      "nombre": "Uzbekistán",
+      "continente": 2,
+      "codigo_iso": "UZB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 423,
+    "fields": {
+      "nombre": "Vietnam",
+      "continente": 2,
+      "codigo_iso": "VNM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 428,
+    "fields": {
+      "nombre": "Yemen",
+      "continente": 2,
+      "codigo_iso": "YEM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 432,
+    "fields": {
+      "nombre": "Albania",
+      "continente": 3,
+      "codigo_iso": "ALB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 436,
+    "fields": {
+      "nombre": "Alemania",
+      "continente": 3,
+      "codigo_iso": "DEU"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 442,
+    "fields": {
+      "nombre": "Andorra",
+      "continente": 3,
+      "codigo_iso": "AND"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 445,
+    "fields": {
+      "nombre": "Austria",
+      "continente": 3,
+      "codigo_iso": "AUT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 449,
+    "fields": {
+      "nombre": "Bélgica",
+      "continente": 3,
+      "codigo_iso": "BEL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 453,
+    "fields": {
+      "nombre": "Bielorrusia",
+      "continente": 3,
+      "codigo_iso": "BLR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 457,
+    "fields": {
+      "nombre": "Bosnia y Herzegovina",
+      "continente": 3,
+      "codigo_iso": "BIH"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 461,
+    "fields": {
+      "nombre": "Bulgaria",
+      "continente": 3,
+      "codigo_iso": "BGR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 465,
+    "fields": {
+      "nombre": "Chipre",
+      "continente": 3,
+      "codigo_iso": "CYP"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 469,
+    "fields": {
+      "nombre": "Croacia",
+      "continente": 3,
+      "codigo_iso": "HRV"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 473,
+    "fields": {
+      "nombre": "Dinamarca",
+      "continente": 3,
+      "codigo_iso": "DNK"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 478,
+    "fields": {
+      "nombre": "Eslovaquia",
+      "continente": 3,
+      "codigo_iso": "SVK"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 482,
+    "fields": {
+      "nombre": "Eslovenia",
+      "continente": 3,
+      "codigo_iso": "SVN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 486,
+    "fields": {
+      "nombre": "España",
+      "continente": 3,
+      "codigo_iso": "ESP"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 492,
+    "fields": {
+      "nombre": "Estonia",
+      "continente": 3,
+      "codigo_iso": "EST"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 496,
+    "fields": {
+      "nombre": "Finlandia",
+      "continente": 3,
+      "codigo_iso": "FIN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 501,
+    "fields": {
+      "nombre": "Francia",
+      "continente": 3,
+      "codigo_iso": "FRA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 507,
+    "fields": {
+      "nombre": "Georgia",
+      "continente": 3,
+      "codigo_iso": "GEO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 511,
+    "fields": {
+      "nombre": "Grecia",
+      "continente": 3,
+      "codigo_iso": "GRC"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 517,
+    "fields": {
+      "nombre": "Hungría",
+      "continente": 3,
+      "codigo_iso": "HUN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 521,
+    "fields": {
+      "nombre": "Irlanda",
+      "continente": 3,
+      "codigo_iso": "IRL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 527,
+    "fields": {
+      "nombre": "Islandia",
+      "continente": 3,
+      "codigo_iso": "ISL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 532,
+    "fields": {
+      "nombre": "Italia",
+      "continente": 3,
+      "codigo_iso": "ITA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 538,
+    "fields": {
+      "nombre": "Letonia",
+      "continente": 3,
+      "codigo_iso": "LVA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 542,
+    "fields": {
+      "nombre": "Liechtenstein",
+      "continente": 3,
+      "codigo_iso": "LIE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 546,
+    "fields": {
+      "nombre": "Lituania",
+      "continente": 3,
+      "codigo_iso": "LTU"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 551,
+    "fields": {
+      "nombre": "Luxemburgo",
+      "continente": 3,
+      "codigo_iso": "LUX"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 555,
+    "fields": {
+      "nombre": "Malta",
+      "continente": 3,
+      "codigo_iso": "MLT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 559,
+    "fields": {
+      "nombre": "Moldavia",
+      "continente": 3,
+      "codigo_iso": "MDA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 563,
+    "fields": {
+      "nombre": "Mónaco",
+      "continente": 3,
+      "codigo_iso": "MCO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 566,
+    "fields": {
+      "nombre": "Montenegro",
+      "continente": 3,
+      "codigo_iso": "MNE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 570,
+    "fields": {
+      "nombre": "Noruega",
+      "continente": 3,
+      "codigo_iso": "NOR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 576,
+    "fields": {
+      "nombre": "Países Bajos",
+      "continente": 3,
+      "codigo_iso": "NLD"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 581,
+    "fields": {
+      "nombre": "Polonia",
+      "continente": 3,
+      "codigo_iso": "POL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 587,
+    "fields": {
+      "nombre": "Portugal",
+      "continente": 3,
+      "codigo_iso": "PRT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 592,
+    "fields": {
+      "nombre": "Reino Unido",
+      "continente": 3,
+      "codigo_iso": "GBR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 598,
+    "fields": {
+      "nombre": "República Checa",
+      "continente": 3,
+      "codigo_iso": "CZE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 603,
+    "fields": {
+      "nombre": "Rumanía",
+      "continente": 3,
+      "codigo_iso": "ROU"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 609,
+    "fields": {
+      "nombre": "Rusia",
+      "continente": 3,
+      "codigo_iso": "RUS"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 615,
+    "fields": {
+      "nombre": "San Marino",
+      "continente": 3,
+      "codigo_iso": "SMR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 618,
+    "fields": {
+      "nombre": "Serbia",
+      "continente": 3,
+      "codigo_iso": "SRB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 623,
+    "fields": {
+      "nombre": "Suecia",
+      "continente": 3,
+      "codigo_iso": "SWE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 629,
+    "fields": {
+      "nombre": "Suiza",
+      "continente": 3,
+      "codigo_iso": "CHE"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 634,
+    "fields": {
+      "nombre": "Ucrania",
+      "continente": 3,
+      "codigo_iso": "UKR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 640,
+    "fields": {
+      "nombre": "Vaticano",
+      "continente": 3,
+      "codigo_iso": "VAT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 644,
+    "fields": {
+      "nombre": "Antigua y Barbuda",
+      "continente": 4,
+      "codigo_iso": "ATG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 647,
+    "fields": {
+      "nombre": "Argentina",
+      "continente": 4,
+      "codigo_iso": "ARG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 653,
+    "fields": {
+      "nombre": "Bahamas",
+      "continente": 4,
+      "codigo_iso": "BHS"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 657,
+    "fields": {
+      "nombre": "Barbados",
+      "continente": 4,
+      "codigo_iso": "BRB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 661,
+    "fields": {
+      "nombre": "Belice",
+      "continente": 4,
+      "codigo_iso": "BLZ"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 665,
+    "fields": {
+      "nombre": "Bolivia",
+      "continente": 4,
+      "codigo_iso": "BOL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 670,
+    "fields": {
+      "nombre": "Brasil",
+      "continente": 4,
+      "codigo_iso": "BRA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 676,
+    "fields": {
+      "nombre": "Canadá",
+      "continente": 4,
+      "codigo_iso": "CAN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 682,
+    "fields": {
+      "nombre": "Chile",
+      "continente": 4,
+      "codigo_iso": "CHL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 688,
+    "fields": {
+      "nombre": "Colombia",
+      "continente": 4,
+      "codigo_iso": "COL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 694,
+    "fields": {
+      "nombre": "Costa Rica",
+      "continente": 4,
+      "codigo_iso": "CRI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 699,
+    "fields": {
+      "nombre": "Cuba",
+      "continente": 4,
+      "codigo_iso": "CUB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 703,
+    "fields": {
+      "nombre": "Dominica",
+      "continente": 4,
+      "codigo_iso": "DMA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 707,
+    "fields": {
+      "nombre": "Ecuador",
+      "continente": 4,
+      "codigo_iso": "ECU"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 712,
+    "fields": {
+      "nombre": "El Salvador",
+      "continente": 4,
+      "codigo_iso": "SLV"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 717,
+    "fields": {
+      "nombre": "Estados Unidos",
+      "continente": 4,
+      "codigo_iso": "USA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 723,
+    "fields": {
+      "nombre": "Granada",
+      "continente": 4,
+      "codigo_iso": "GRD"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 727,
+    "fields": {
+      "nombre": "Guatemala",
+      "continente": 4,
+      "codigo_iso": "GTM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 733,
+    "fields": {
+      "nombre": "Guyana",
+      "continente": 4,
+      "codigo_iso": "GUY"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 738,
+    "fields": {
+      "nombre": "Haití",
+      "continente": 4,
+      "codigo_iso": "HTI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 743,
+    "fields": {
+      "nombre": "Honduras",
+      "continente": 4,
+      "codigo_iso": "HND"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 748,
+    "fields": {
+      "nombre": "Jamaica",
+      "continente": 4,
+      "codigo_iso": "JAM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 753,
+    "fields": {
+      "nombre": "México",
+      "continente": 4,
+      "codigo_iso": "MEX"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 759,
+    "fields": {
+      "nombre": "Nicaragua",
+      "continente": 4,
+      "codigo_iso": "NIC"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 764,
+    "fields": {
+      "nombre": "Panamá",
+      "continente": 4,
+      "codigo_iso": "PAN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 769,
+    "fields": {
+      "nombre": "Paraguay",
+      "continente": 4,
+      "codigo_iso": "PRY"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 775,
+    "fields": {
+      "nombre": "Perú",
+      "continente": 4,
+      "codigo_iso": "PER"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 781,
+    "fields": {
+      "nombre": "República Dominicana",
+      "continente": 4,
+      "codigo_iso": "DOM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 786,
+    "fields": {
+      "nombre": "San Cristóbal y Nieves",
+      "continente": 4,
+      "codigo_iso": "KNA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 790,
+    "fields": {
+      "nombre": "San Vicente y las Granadinas",
+      "continente": 4,
+      "codigo_iso": "VCT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 794,
+    "fields": {
+      "nombre": "Santa Lucía",
+      "continente": 4,
+      "codigo_iso": "LCA"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 798,
+    "fields": {
+      "nombre": "Surinam",
+      "continente": 4,
+      "codigo_iso": "SUR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 802,
+    "fields": {
+      "nombre": "Trinidad y Tobago",
+      "continente": 4,
+      "codigo_iso": "TTO"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 808,
+    "fields": {
+      "nombre": "Uruguay",
+      "continente": 4,
+      "codigo_iso": "URY"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 813,
+    "fields": {
+      "nombre": "Venezuela",
+      "continente": 4,
+      "codigo_iso": "VEN"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 819,
+    "fields": {
+      "nombre": "Australia",
+      "continente": 5,
+      "codigo_iso": "AUS"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 825,
+    "fields": {
+      "nombre": "Fiyi",
+      "continente": 5,
+      "codigo_iso": "FJI"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 829,
+    "fields": {
+      "nombre": "Islas Marshall",
+      "continente": 5,
+      "codigo_iso": "MHL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 833,
+    "fields": {
+      "nombre": "Islas Salomón",
+      "continente": 5,
+      "codigo_iso": "SLB"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 837,
+    "fields": {
+      "nombre": "Kiribati",
+      "continente": 5,
+      "codigo_iso": "KIR"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 841,
+    "fields": {
+      "nombre": "Micronesia",
+      "continente": 5,
+      "codigo_iso": "FSM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 845,
+    "fields": {
+      "nombre": "Nauru",
+      "continente": 5,
+      "codigo_iso": "NRU"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 848,
+    "fields": {
+      "nombre": "Nueva Zelanda",
+      "continente": 5,
+      "codigo_iso": "NZL"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 853,
+    "fields": {
+      "nombre": "Palaos",
+      "continente": 5,
+      "codigo_iso": "PLW"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 857,
+    "fields": {
+      "nombre": "Papúa Nueva Guinea",
+      "continente": 5,
+      "codigo_iso": "PNG"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 861,
+    "fields": {
+      "nombre": "Samoa",
+      "continente": 5,
+      "codigo_iso": "WSM"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 865,
+    "fields": {
+      "nombre": "Tonga",
+      "continente": 5,
+      "codigo_iso": "TON"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 869,
+    "fields": {
+      "nombre": "Tuvalu",
+      "continente": 5,
+      "codigo_iso": "TUV"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 873,
+    "fields": {
+      "nombre": "Vanuatu",
+      "continente": 5,
+      "codigo_iso": "VUT"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 877,
+    "fields": {
+      "nombre": "Kosovo",
+      "continente": 6,
+      "codigo_iso": "XKX"
+    }
+  },
+  {
+    "model": "mitos.pais",
+    "pk": 881,
+    "fields": {
+      "nombre": "Palestina",
+      "continente": 6,
+      "codigo_iso": "PSE"
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 8,
+    "fields": {
+      "titulo": "Kianda",
+      "pais": 7,
+      "descripcion": "Diosa de las aguas profundas venerada por el pueblo mbundu, protectora de los pescadores y señora del mar."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 9,
+    "fields": {
+      "titulo": "La Serpiente Arcoíris",
+      "pais": 7,
+      "descripcion": "Poderosa serpiente celestial que conecta el cielo con la tierra, creadora de los ríos y valles de Angola."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 10,
+    "fields": {
+      "titulo": "Espíritus Imbangala",
+      "pais": 7,
+      "descripcion": "Entidades ancestrales guerreras del reino Imbangala que protegen a los cazadores en la sabana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 12,
+    "fields": {
+      "titulo": "Aisha Kandisha",
+      "pais": 11,
+      "descripcion": "Seductora criatura nocturna de la mitología bereber que hechiza a los hombres incautos en los caminos solitarios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 13,
+    "fields": {
+      "titulo": "Los Djinn del Sahara",
+      "pais": 11,
+      "descripcion": "Espíritus de fuego que habitan en las dunas del desierto, capaces de conceder dones o extraviar viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 14,
+    "fields": {
+      "titulo": "Amamellen",
+      "pais": 11,
+      "descripcion": "Gigante primordial de la cosmogonía tuareg que sostiene el cielo sobre sus hombros en el horizonte del desierto."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 16,
+    "fields": {
+      "titulo": "Dan",
+      "pais": 15,
+      "descripcion": "Serpiente sagrada del pueblo fon que representa la fuerza vital y el arcoíris, guardiana del conocimiento ancestral."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 17,
+    "fields": {
+      "titulo": "Zangbeto",
+      "pais": 15,
+      "descripcion": "Espíritu guardián de la noche que vigila los pueblos vudú, manifestado en trajes de paja danzantes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 18,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 15,
+      "descripcion": "Poderosa deidad acuática de gran belleza que otorga riqueza y fertilidad a sus devotos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 20,
+    "fields": {
+      "titulo": "Modimo",
+      "pais": 19,
+      "descripcion": "Ser supremo creador del mundo en la mitología tswana, habitante del cielo que gobierna la vida y la muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 21,
+    "fields": {
+      "titulo": "Tokoloshe",
+      "pais": 19,
+      "descripcion": "Duende acuático travieso que causa pesadillas y enfermedades, invocado por hechiceros para sembrar el caos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 22,
+    "fields": {
+      "titulo": "Mamlambo",
+      "pais": 19,
+      "descripcion": "Criatura acuática gigante que devora a los incautos en los ríos, conocida como la señora de las aguas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 24,
+    "fields": {
+      "titulo": "Nyamé",
+      "pais": 23,
+      "descripcion": "Dios celeste del pueblo mossi que creó el universo y envió la lluvia para fecundar la tierra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 25,
+    "fields": {
+      "titulo": "Kinkirsi",
+      "pais": 23,
+      "descripcion": "Pequeños seres del bosque que juegan travesuras a los viajeros, invisibles para la mayoría de los humanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 26,
+    "fields": {
+      "titulo": "Do",
+      "pais": 23,
+      "descripcion": "Máscara sagrada que representa el espíritu del monte, utilizada en rituales de iniciación de los bwa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 28,
+    "fields": {
+      "titulo": "Kiranga",
+      "pais": 27,
+      "descripcion": "Rey mítico y héroe cultural del pueblo rundi, quien trajo el fuego y la civilización a los valles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 29,
+    "fields": {
+      "titulo": "Imandwa",
+      "pais": 27,
+      "descripcion": "Espíritus de los ancestros reales que protegen a la familia real y al pueblo de las desgracias."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 30,
+    "fields": {
+      "titulo": "Nyamuguma",
+      "pais": 27,
+      "descripcion": "Serpiente mítica de las colinas de Burundi que custodia los tesoros ocultos de los antiguos reyes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 32,
+    "fields": {
+      "titulo": "Sirenas Criollas",
+      "pais": 31,
+      "descripcion": "Espíritus marinos que cantan a los pescadores en las noches de luna llena, mezcla de tradiciones africanas y portuguesas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 33,
+    "fields": {
+      "titulo": "Bruxas",
+      "pais": 31,
+      "descripcion": "Ancianas transformadas en aves nocturnas que acechan a los niños desobedientes en las islas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 34,
+    "fields": {
+      "titulo": "Alma de los Navegantes",
+      "pais": 31,
+      "descripcion": "Fantasmas de marineros perdidos que vagan por las calas de Cabo Verde guiando barcos a la salvación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 36,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 35,
+      "descripcion": "Deidad acuática de larga cabellera que emerge del río Sanaga para bendecir o castigar a los pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 37,
+    "fields": {
+      "titulo": "Jengu",
+      "pais": 35,
+      "descripcion": "Espíritus de agua dulce del pueblo sawa que curan enfermedades y protegen a los niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 38,
+    "fields": {
+      "titulo": "Ekong",
+      "pais": 35,
+      "descripcion": "Guerrero mítico revestido de piel de leopardo que simboliza la fuerza y el honor del pueblo beti."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 40,
+    "fields": {
+      "titulo": "Sao",
+      "pais": 39,
+      "descripcion": "Gigantes legendarios que habitaron las orillas del lago Chad, constructores de las antiguas ciudades de barro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 41,
+    "fields": {
+      "titulo": "Margaï",
+      "pais": 39,
+      "descripcion": "Genio protector del ganado y los pastores que castiga a quienes maltratan a los animales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 42,
+    "fields": {
+      "titulo": "Espíritus del lago Chad",
+      "pais": 39,
+      "descripcion": "Entidades acuáticas que emergen en las tormentas para proteger la pesca y la navegación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 44,
+    "fields": {
+      "titulo": "Djinn de las islas",
+      "pais": 43,
+      "descripcion": "Espíritus de fuego que habitan en los volcanes de las Comoras, respetados por los pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 45,
+    "fields": {
+      "titulo": "Mutsamudu",
+      "pais": 43,
+      "descripcion": "Princesa legendaria que se transformó en tortuga marina para escapar de un matrimonio forzado."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 46,
+    "fields": {
+      "titulo": "Espíritus marinos",
+      "pais": 43,
+      "descripcion": "Seres del océano Índico que guían a los dhows en la oscuridad y protegen los arrecifes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 48,
+    "fields": {
+      "titulo": "Goli",
+      "pais": 47,
+      "descripcion": "Máscara mítica del pueblo baoulé que encarna la fuerza del toro salvaje durante las ceremonias."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 49,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 47,
+      "descripcion": "Diosa del agua venerada en toda la costa, símbolo de fertilidad, riqueza y poder espiritual."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 50,
+    "fields": {
+      "titulo": "Zamble",
+      "pais": 47,
+      "descripcion": "Espíritu del bosque que enseña la caza y la recolección a los iniciados de la etnia bété."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 52,
+    "fields": {
+      "titulo": "Osiris",
+      "pais": 51,
+      "descripcion": "Dios de la resurrección y el inframundo, cuyo cuerpo fue descuartizado y reconstruido por Isis."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 53,
+    "fields": {
+      "titulo": "Isis",
+      "pais": 51,
+      "descripcion": "Diosa madre de la magia y la curación, la más poderosa hechicera del panteón egipcio."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 54,
+    "fields": {
+      "titulo": "El Ave Bennu",
+      "pais": 51,
+      "descripcion": "Fénix egipcio que renace de sus cenizas cada 500 años, símbolo del sol y la creación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 55,
+    "fields": {
+      "titulo": "Ammit",
+      "pais": 51,
+      "descripcion": "Devoradora de corazones impuros, criatura con cabeza de cocodrilo, torso de león y trasero de hipopótamo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 56,
+    "fields": {
+      "titulo": "El Barquero del Nilo",
+      "pais": 51,
+      "descripcion": "Mítico barquero que transporta las almas de los muertos a través del río hacia el más allá."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 58,
+    "fields": {
+      "titulo": "Zar",
+      "pais": 57,
+      "descripcion": "Espíritus poderosos que poseen a las personas y deben ser apaciguados con rituales musicales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 59,
+    "fields": {
+      "titulo": "Espíritus de las montañas",
+      "pais": 57,
+      "descripcion": "Seres que protegen los picos de la sierra eritrea, visibles solo para los puros de corazón."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 60,
+    "fields": {
+      "titulo": "Hiena sobrenatural",
+      "pais": 57,
+      "descripcion": "Bestia mítica que camina sobre dos patas y se cree que es un hombre transformado por brujería."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 62,
+    "fields": {
+      "titulo": "Tokoloshe",
+      "pais": 61,
+      "descripcion": "Pequeño duende acuático de la tradición nguni que causa enfermedades si no se le respeta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 63,
+    "fields": {
+      "titulo": "Inkanyamba",
+      "pais": 61,
+      "descripcion": "Serpiente gigante que habita en las cascadas y controla las tormentas de verano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 64,
+    "fields": {
+      "titulo": "Serpientes sagradas",
+      "pais": 61,
+      "descripcion": "Ofidios guardianes de los bosques reales que protegen la corona de los reyes de Esuatini."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 66,
+    "fields": {
+      "titulo": "Reina de Saba",
+      "pais": 65,
+      "descripcion": "Legendaria soberana que visitó al rey Salomón, madre de la dinastía imperial etíope."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 67,
+    "fields": {
+      "titulo": "Bouda",
+      "pais": 65,
+      "descripcion": "Hombre hiena que se transforma en animal por la noche para atacar viajeros en los caminos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 68,
+    "fields": {
+      "titulo": "Zar",
+      "pais": 65,
+      "descripcion": "Espíritus del viento que poseen cuerpos humanos y exigen ofrendas y música para liberarlos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 69,
+    "fields": {
+      "titulo": "Arwe",
+      "pais": 65,
+      "descripcion": "Serpiente gigante que aterrorizaba Aksum hasta que fue derrotada por el rey Kaleb."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 71,
+    "fields": {
+      "titulo": "Ngi",
+      "pais": 70,
+      "descripcion": "Gorila sagrado del bosque, símbolo de fuerza venerado en los rituales bwiti."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 72,
+    "fields": {
+      "titulo": "Mvett",
+      "pais": 70,
+      "descripcion": "El gran guerrero civilizador de la mitología fang, maestro del arpa sagrada."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 73,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 70,
+      "descripcion": "Diosa del agua que seduce a los hombres con su belleza y su canto hipnótico."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 75,
+    "fields": {
+      "titulo": "Kankurang",
+      "pais": 74,
+      "descripcion": "Iniciador místico de la tradición mandinga, cubierto de cortezas y hojas que protege los rituales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 76,
+    "fields": {
+      "titulo": "Mansa Wali",
+      "pais": 74,
+      "descripcion": "Rey legendario que navegó el río Gambia en una canoa de oro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 77,
+    "fields": {
+      "titulo": "Jinn africanos",
+      "pais": 74,
+      "descripcion": "Espíritus del fuego que habitan en los baobabs y conceden deseos a cambio de respeto."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 79,
+    "fields": {
+      "titulo": "Anansi",
+      "pais": 78,
+      "descripcion": "La astuta araña tramposa de la tradición akan, dueña de todas las historias del mundo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 80,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 78,
+      "descripcion": "Espíritu del agua traído por los comerciantes europeos, hoy una deidad panafricana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 81,
+    "fields": {
+      "titulo": "Sasabonsam",
+      "pais": 78,
+      "descripcion": "Monstruo del bosque con alas de murciélago que cuelga de los árboles para devorar cazadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 82,
+    "fields": {
+      "titulo": "Asanbosam",
+      "pais": 78,
+      "descripcion": "Criatura con ganchos de hierro por pies que habita en las copas y atrapa a los incautos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 84,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 83,
+      "descripcion": "Poderosa deidad acuática del río Níger que concede fertilidad y protección."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 85,
+    "fields": {
+      "titulo": "Ninkinanka",
+      "pais": 83,
+      "descripcion": "Serpiente arcoíris legendaria que custodia las fuentes de agua en la sabana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 86,
+    "fields": {
+      "titulo": "Espíritus Baga",
+      "pais": 83,
+      "descripcion": "Entidades ancestrales de la etnia baga que habitan en las máscaras rituales costeras."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 88,
+    "fields": {
+      "titulo": "Iran",
+      "pais": 87,
+      "descripcion": "Espíritus protectores del pueblo bijagó que habitan en los árboles sagrados de las islas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 89,
+    "fields": {
+      "titulo": "Ninkinanka",
+      "pais": 87,
+      "descripcion": "Gran serpiente celestial que une el mundo de los vivos con el de los muertos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 90,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 87,
+      "descripcion": "Diosa del agua venerada en las islas Bijagó, protectora de los pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 92,
+    "fields": {
+      "titulo": "Eleng Ndem",
+      "pais": 91,
+      "descripcion": "Ser anfibio de la mitología fang que habita en los ríos de la selva ecuatoguineana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 93,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 91,
+      "descripcion": "Reina del río Muni que atrae con su canto a los pescadores hacia las profundidades."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 94,
+    "fields": {
+      "titulo": "Abira",
+      "pais": 91,
+      "descripcion": "Ritual mítico de purificación que expulsa los malos espíritus de las aldeas costeras."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 96,
+    "fields": {
+      "titulo": "Nandi Bear",
+      "pais": 95,
+      "descripcion": "Bestia legendaria similar a un oso que aterroriza las aldeas del oeste de Kenia."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 97,
+    "fields": {
+      "titulo": "Chemosit",
+      "pais": 95,
+      "descripcion": "Monstruo devorador de cerebros que acecha en el Monte Elgon, temido por los kalenjin."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 98,
+    "fields": {
+      "titulo": "Mngwa",
+      "pais": 95,
+      "descripcion": "Feroz felino gigante de la mitología suajili que caza en las noches sin luna."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 100,
+    "fields": {
+      "titulo": "Molimo",
+      "pais": 99,
+      "descripcion": "Espíritu de la montaña que habita en el Macizo de Maloti y protege a los pastores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 101,
+    "fields": {
+      "titulo": "Tokoloshe",
+      "pais": 99,
+      "descripcion": "Ser travieso del agua que los basotho mantienen a raya elevando sus camas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 102,
+    "fields": {
+      "titulo": "Serpiente del Maloti",
+      "pais": 99,
+      "descripcion": "Reptil gigante que custodia las cavernas con tesoros de los antiguos reyes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 104,
+    "fields": {
+      "titulo": "Nyancong",
+      "pais": 103,
+      "descripcion": "Espíritu del bosque de la etnia kpelle que educa a los jóvenes en los rituales de iniciación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 105,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 103,
+      "descripcion": "Deidad del mar traída por los esclavos retornados, venerada en toda la costa liberiana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 106,
+    "fields": {
+      "titulo": "Espíritus del bosque",
+      "pais": 103,
+      "descripcion": "Entidades que protegen la selva virgen y castigan a quienes talan árboles sagrados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 108,
+    "fields": {
+      "titulo": "Jinn del Sahara",
+      "pais": 107,
+      "descripcion": "Espíritus de fuego que danzan en los espejismos del desierto libio."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 109,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 107,
+      "descripcion": "Criatura cambiaformas que habita en las ruinas romanas y devora viajeros solitarios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 110,
+    "fields": {
+      "titulo": "Amamellen",
+      "pais": 107,
+      "descripcion": "Titán bereber que carga las montañas de la cordillera del Atlas sobre sus espaldas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 112,
+    "fields": {
+      "titulo": "Kalanoro",
+      "pais": 111,
+      "descripcion": "Pequeñas criaturas peludas del bosque que raptan niños desobedientes en la selva malgache."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 113,
+    "fields": {
+      "titulo": "Trimobe",
+      "pais": 111,
+      "descripcion": "Espíritu de la riqueza que concede prosperidad a cambio de sacrificios rituales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 114,
+    "fields": {
+      "titulo": "Vazimba",
+      "pais": 111,
+      "descripcion": "Antiguos habitantes legendarios de Madagascar, espíritus ancestrales que protegen los ríos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 116,
+    "fields": {
+      "titulo": "Napolo",
+      "pais": 115,
+      "descripcion": "Serpiente monstruosa del lago Malaui que causa tormentas y devora pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 117,
+    "fields": {
+      "titulo": "Mlondola",
+      "pais": 115,
+      "descripcion": "Espíritu guardián de la montaña Mulanje que protege los bosques de cedro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 118,
+    "fields": {
+      "titulo": "Espíritus ancestrales Chewa",
+      "pais": 115,
+      "descripcion": "Entidades que guían a los vivos a través de las ceremonias Gule Wamkulu."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 120,
+    "fields": {
+      "titulo": "Faro",
+      "pais": 119,
+      "descripcion": "Dios del agua del pueblo bambara que trajo la civilización y las reglas morales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 121,
+    "fields": {
+      "titulo": "Mousso Koroni",
+      "pais": 119,
+      "descripcion": "Diosa primordial de la tierra, creadora de la agricultura y madre de la humanidad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 122,
+    "fields": {
+      "titulo": "Ninkinanka",
+      "pais": 119,
+      "descripcion": "Serpiente arcoíris de la mitología mandinga que fertiliza los campos con su paso."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 124,
+    "fields": {
+      "titulo": "Aisha Kandisha",
+      "pais": 123,
+      "descripcion": "Demonio femenino bereber de largos cabellos y piernas de cabra que acecha en los caminos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 125,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 123,
+      "descripcion": "Espíritus de fuego que habitan en las medinas y fuentes del Magreb."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 126,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 123,
+      "descripcion": "Criatura devoradora de cadáveres que merodea los cementerios del Atlas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 127,
+    "fields": {
+      "titulo": "El Hombre Azul del desierto",
+      "pais": 123,
+      "descripcion": "Mítico tuareg vestido de añil que guía a los perdidos por el Sahara."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 129,
+    "fields": {
+      "titulo": "Tizan",
+      "pais": 128,
+      "descripcion": "Esclavo legendario que desafió a los colonizadores, transformado en espíritu protector."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 130,
+    "fields": {
+      "titulo": "La Dama Blanca de Curepipe",
+      "pais": 128,
+      "descripcion": "Fantasma de una mujer europea que vaga por la ciudad en las noches de luna."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 131,
+    "fields": {
+      "titulo": "Espíritus del volcán",
+      "pais": 128,
+      "descripcion": "Entidades que emergen del cráter del Trou aux Cerfs en noches de tormenta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 133,
+    "fields": {
+      "titulo": "Jinn del Sahara",
+      "pais": 132,
+      "descripcion": "Espíritus nómadas del desierto que guían o extravían a las caravanas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 134,
+    "fields": {
+      "titulo": "Hombres Azules",
+      "pais": 132,
+      "descripcion": "Míticos guerreros tuareg envueltos en túnicas índigo, protectores de las rutas comerciales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 135,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 132,
+      "descripcion": "Demonio del desierto que atrae a los beduinos con espejismos hacia su perdición."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 137,
+    "fields": {
+      "titulo": "Nyaminyami",
+      "pais": 136,
+      "descripcion": "Diosa serpiente del río Zambeze, protectora del pueblo tonga contra las inundaciones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 138,
+    "fields": {
+      "titulo": "Espíritus Nguni",
+      "pais": 136,
+      "descripcion": "Ancestros guerreros del sur que cabalgan cebras en el cielo nocturno."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 139,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 136,
+      "descripcion": "Deidad del océano Índico que otorga fertilidad y riqueza a los pescadores mozambiqueños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 141,
+    "fields": {
+      "titulo": "Hai-uri",
+      "pais": 140,
+      "descripcion": "Bestia acuática de la mitología san que emerge de los pozos del desierto."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 142,
+    "fields": {
+      "titulo": "Tokoloshe",
+      "pais": 140,
+      "descripcion": "Duende de los ríos que los himba evitan al cruzar los vados sagrados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 143,
+    "fields": {
+      "titulo": "Heitsi-Eibib",
+      "pais": 140,
+      "descripcion": "Héroe cultural y dios trickster de los san, cazador inmortal y sanador."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 145,
+    "fields": {
+      "titulo": "Ghoul del Sahara",
+      "pais": 144,
+      "descripcion": "Monstruo del desierto que cambia de forma para engañar a los nómadas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 146,
+    "fields": {
+      "titulo": "Hauka",
+      "pais": 144,
+      "descripcion": "Espíritus de posesión que imitan a los oficiales coloniales franceses en rituales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 147,
+    "fields": {
+      "titulo": "Espíritus del Aïr",
+      "pais": 144,
+      "descripcion": "Genios protectores de las montañas del Aïr venerados por los tuareg."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 149,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 148,
+      "descripcion": "Poderosa diosa del agua venerada por los igbo y yoruba, dueña de la riqueza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 150,
+    "fields": {
+      "titulo": "Ọ̀gbánje",
+      "pais": 148,
+      "descripcion": "Niños espíritu que nacen y mueren repetidamente, atrapados entre dos mundos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 151,
+    "fields": {
+      "titulo": "Ekwensu",
+      "pais": 148,
+      "descripcion": "Espíritu del caos y la guerra en la mitología igbo, trickster malicioso."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 152,
+    "fields": {
+      "titulo": "Sasabonsam",
+      "pais": 148,
+      "descripcion": "Criatura vampírica del bosque que cuelga de los árboles de la selva nigeriana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 154,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 153,
+      "descripcion": "Espíritu del río Ubangui venerado por los pueblos de la cuenca del Congo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 155,
+    "fields": {
+      "titulo": "Ngi",
+      "pais": 153,
+      "descripcion": "Gorila sagrado de la selva centroafricana, mensajero de los dioses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 156,
+    "fields": {
+      "titulo": "Espíritus del bosque",
+      "pais": 153,
+      "descripcion": "Entidades que protegen la selva tropical y guían a los cazadores pygmeos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 158,
+    "fields": {
+      "titulo": "Emela-Ntouka",
+      "pais": 157,
+      "descripcion": "Monstruo acuático del lago Tele, un ceratopsiano mítico de la cuenca del Congo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 159,
+    "fields": {
+      "titulo": "Mokele-Mbembe",
+      "pais": 157,
+      "descripcion": "Legendario dinosaurio vivo que habita en los ríos de la selva congoleña."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 160,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 157,
+      "descripcion": "Diosa del río Congo que bendice con fertilidad y prosperidad a sus fieles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 162,
+    "fields": {
+      "titulo": "Mokele-Mbembe",
+      "pais": 161,
+      "descripcion": "La bestia más famosa de la criptozoología africana, un saurópodo del río Congo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 163,
+    "fields": {
+      "titulo": "Kasai Rex",
+      "pais": 161,
+      "descripcion": "Tiranosaurio legendario avistado en la región de Kasai por exploradores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 164,
+    "fields": {
+      "titulo": "Emela-Ntouka",
+      "pais": 161,
+      "descripcion": "El 'matador de elefantes', criatura acuática del lago Bangweulu."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 165,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 161,
+      "descripcion": "Poderosa divinidad acuática del río Congo, venerada en toda la región."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 167,
+    "fields": {
+      "titulo": "Imanzi",
+      "pais": 166,
+      "descripcion": "Héroe legendario de la mitología ruandesa que derrotó a la serpiente monstruosa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 168,
+    "fields": {
+      "titulo": "Nyabinghi",
+      "pais": 166,
+      "descripcion": "Reina ancestral de gran poder espiritual que protege a las mujeres."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 169,
+    "fields": {
+      "titulo": "Impundu",
+      "pais": 166,
+      "descripcion": "Espíritu del trueno que habita en las colinas de Ruanda y controla las tormentas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 171,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 170,
+      "descripcion": "Sirena del Golfo de Guinea que protege los mares de las islas tropicales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 172,
+    "fields": {
+      "titulo": "Espíritus del cacao",
+      "pais": 170,
+      "descripcion": "Ancestros de los antiguos esclavos que bendicen las plantaciones de cacao."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 173,
+    "fields": {
+      "titulo": "Tortuga sagrada",
+      "pais": 170,
+      "descripcion": "Animal mítico que según la leyenda formó las islas al emerger del océano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 175,
+    "fields": {
+      "titulo": "Kankurang",
+      "pais": 174,
+      "descripcion": "Iniciador sagrado mandinga que viste cortezas rojas y hojas de baobab."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 176,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 174,
+      "descripcion": "Diosa del mar venerada en la costa senegalesa, protectora de los pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 177,
+    "fields": {
+      "titulo": "Ninki Nanka",
+      "pais": 174,
+      "descripcion": "Dragón africano de los manglares que solo se aparece a los elegidos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 179,
+    "fields": {
+      "titulo": "Espíritu de Moyenne",
+      "pais": 178,
+      "descripcion": "Fantasma de un tesorero británico que aún custodia su oro enterrado en la isla."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 180,
+    "fields": {
+      "titulo": "Sirenas del Índico",
+      "pais": 178,
+      "descripcion": "Seres marinos que cantan a los marineros entre los arrecifes de granito."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 181,
+    "fields": {
+      "titulo": "Fantasmas piratas",
+      "pais": 178,
+      "descripcion": "Almas de piratas que entierran tesoros en las islas y protegen sus botines."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 183,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 182,
+      "descripcion": "Diosa del agua de la península de Sierra Leona, venerada en las playas de arena blanca."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 184,
+    "fields": {
+      "titulo": "Bundo",
+      "pais": 182,
+      "descripcion": "Sociedad secreta femenina con poderes espirituales que inicia a las jóvenes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 185,
+    "fields": {
+      "titulo": "Devil Bush",
+      "pais": 182,
+      "descripcion": "Espíritu del bosque sagrado donde los cazadores realizan ofrendas antes de cazar."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 187,
+    "fields": {
+      "titulo": "Arawelo",
+      "pais": 186,
+      "descripcion": "Reina guerrera legendaria que gobernó Somalia y desafió el patriarcado."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 188,
+    "fields": {
+      "titulo": "Qori Ismaris",
+      "pais": 186,
+      "descripcion": "Hombre con poder de convertirse en hiena, temido por los pastores nómadas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 189,
+    "fields": {
+      "titulo": "Jinn del Cuerno de África",
+      "pais": 186,
+      "descripcion": "Espíritus del desierto somalí que protegen los pozos de agua sagrados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 191,
+    "fields": {
+      "titulo": "Tokoloshe",
+      "pais": 190,
+      "descripcion": "Mítica criatura acuática de la tradición zulú que causa enfermedades."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 192,
+    "fields": {
+      "titulo": "Inkanyamba",
+      "pais": 190,
+      "descripcion": "Serpiente gigante de las cataratas Howick, señora de las tormentas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 193,
+    "fields": {
+      "titulo": "Grootslang",
+      "pais": 190,
+      "descripcion": "Serpiente elefante de la cueva Wonderboom, la criatura más antigua de Sudáfrica."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 194,
+    "fields": {
+      "titulo": "Mamlambo",
+      "pais": 190,
+      "descripcion": "Diosa del río que devora a los incautos en las aguas del Cabo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 195,
+    "fields": {
+      "titulo": "Lightning Bird",
+      "pais": 190,
+      "descripcion": "Ave celestial que genera relámpagos con sus alas y truenos con su voz."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 197,
+    "fields": {
+      "titulo": "Zar",
+      "pais": 196,
+      "descripcion": "Espíritus de posesión del norte de África que exigen rituales musicales de sanación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 198,
+    "fields": {
+      "titulo": "Jinn del Nilo",
+      "pais": 196,
+      "descripcion": "Espíritus del río que emergen en las crecidas para bendecir las cosechas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 199,
+    "fields": {
+      "titulo": "Abu Rigl Maslukha",
+      "pais": 196,
+      "descripcion": "Criatura de una sola pierna que salta por el desierto devorando viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 201,
+    "fields": {
+      "titulo": "Nyaliep",
+      "pais": 200,
+      "descripcion": "Monstruo acuático del Nilo Blanco que ataca a las canoas de los pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 202,
+    "fields": {
+      "titulo": "Espíritus Dinka",
+      "pais": 200,
+      "descripcion": "Ancestros protectores del ganado que guían a los pastores en la sabana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 203,
+    "fields": {
+      "titulo": "Cocodrilo sagrado",
+      "pais": 200,
+      "descripcion": "Reptil venerado por los pueblos del Nilo, mensajero del dios creador."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 205,
+    "fields": {
+      "titulo": "Popobawa",
+      "pais": 204,
+      "descripcion": "Criatura alada que ataca las aldeas del archipiélago de Zanzíbar en la oscuridad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 206,
+    "fields": {
+      "titulo": "Nandi Bear",
+      "pais": 204,
+      "descripcion": "Bestia legendaria del este de África con cabeza de oso y cuerpo de leopardo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 207,
+    "fields": {
+      "titulo": "Mngwa",
+      "pais": 204,
+      "descripcion": "Felino monstruoso que caza en las plantaciones de café del monte Kilimanjaro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 208,
+    "fields": {
+      "titulo": "Shetani",
+      "pais": 204,
+      "descripcion": "Espíritus del monte Meru que poseen a los bailarines en ceremonias tradicionales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 210,
+    "fields": {
+      "titulo": "Mami Wata",
+      "pais": 209,
+      "descripcion": "Deidad acuática venerada en toda la costa togolesa, dueña del océano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 211,
+    "fields": {
+      "titulo": "Zangbeto",
+      "pais": 209,
+      "descripcion": "Guardianes nocturnos del vudú que patrullan las aldeas en trajes de paja."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 212,
+    "fields": {
+      "titulo": "Legba",
+      "pais": 209,
+      "descripcion": "Trickster divino mensajero entre los humanos y los dioses en la religión vudú."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 214,
+    "fields": {
+      "titulo": "Bachwezi",
+      "pais": 213,
+      "descripcion": "Semidioses legendarios de la dinastía Kitara que trajeron la civilización."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 215,
+    "fields": {
+      "titulo": "Walumbe",
+      "pais": 213,
+      "descripcion": "Espíritu de la muerte que persigue a la humanidad, hermano del dios creador."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 216,
+    "fields": {
+      "titulo": "Nambi",
+      "pais": 213,
+      "descripcion": "Doncella celestial que bajó a la tierra y se casó con un humano, trayendo la vida."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 218,
+    "fields": {
+      "titulo": "Jinn del desierto",
+      "pais": 217,
+      "descripcion": "Espíritus nómadas que protegen las rutas de caravanas en el desierto de Danakil."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 219,
+    "fields": {
+      "titulo": "Zar",
+      "pais": 217,
+      "descripcion": "Poderosos espíritus que poseen cuerpos humanos en rituales de sanación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 220,
+    "fields": {
+      "titulo": "Ayaanle",
+      "pais": 217,
+      "descripcion": "Ángeles guardianes de la tradición somalí que protegen a los niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 222,
+    "fields": {
+      "titulo": "Nyaminyami",
+      "pais": 221,
+      "descripcion": "Diosa serpiente del río Zambeze que protege al pueblo batonga."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 223,
+    "fields": {
+      "titulo": "Grootslang",
+      "pais": 221,
+      "descripcion": "Elefante serpiente de las minas de cobre, guardián de piedras preciosas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 224,
+    "fields": {
+      "titulo": "Kalulu",
+      "pais": 221,
+      "descripcion": "Conejo astuto de la tradición oral zambiana, héroe trickster."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 226,
+    "fields": {
+      "titulo": "Nyaminyami",
+      "pais": 225,
+      "descripcion": "Serpiente mítica del río Zambeze, protectora de las cataratas Victoria."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 227,
+    "fields": {
+      "titulo": "Tokoloshe",
+      "pais": 225,
+      "descripcion": "Ser acuático invocado por los hechiceros para causar discordia."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 228,
+    "fields": {
+      "titulo": "Grootslang",
+      "pais": 225,
+      "descripcion": "Criatura de la cueva de Ruchera que guarda tesoros antiguos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 229,
+    "fields": {
+      "titulo": "Mhondoro",
+      "pais": 225,
+      "descripcion": "Espíritu león que encarna a los jefes ancestrales de la cultura shona."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 231,
+    "fields": {
+      "titulo": "Peri",
+      "pais": 230,
+      "descripcion": "Ser alado de la mitología persa y afgana, espíritu benevolente que protege a los humanos de los demonios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 232,
+    "fields": {
+      "titulo": "Div",
+      "pais": 230,
+      "descripcion": "Criatura demoníaca gigante que habita en las montañas de Hindu Kush, símbolo del mal primordial."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 233,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 230,
+      "descripcion": "Ave mítica gigante de gran sabiduría que anida en los árboles de la vida y posee conocimientos curativos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 235,
+    "fields": {
+      "titulo": "Los Jinn",
+      "pais": 234,
+      "descripcion": "Seres de fuego sin humo creados por Alá, habitantes del desierto que interactúan con los humanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 236,
+    "fields": {
+      "titulo": "El Ghoul",
+      "pais": 234,
+      "descripcion": "Demonio cambiaformas que habita en los cementerios y se alimenta de carne humana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 237,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 234,
+      "descripcion": "Pez cósmico gigante que sostiene la tierra en la cosmología árabe clásica."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 238,
+    "fields": {
+      "titulo": "Roc (Rukh)",
+      "pais": 234,
+      "descripcion": "Ave colosal capaz de levantar elefantes con sus garras, descrita por Simbad el Marino."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 240,
+    "fields": {
+      "titulo": "Aralez",
+      "pais": 239,
+      "descripcion": "Perros alados divinos que resucitan a los guerreros caídos lamiendo sus heridas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 241,
+    "fields": {
+      "titulo": "Shahmaran",
+      "pais": 239,
+      "descripcion": "Sabia reina serpiente de medio cuerpo humano que custodia secretos ancestrales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 242,
+    "fields": {
+      "titulo": "Vishap",
+      "pais": 239,
+      "descripcion": "Dragones de las montañas armenias que roban agua y deben ser vencidos por héroes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 244,
+    "fields": {
+      "titulo": "Shahmaran",
+      "pais": 243,
+      "descripcion": "Reina serpiente de la sabiduría que reina en el subsuelo de Bakú."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 245,
+    "fields": {
+      "titulo": "Div",
+      "pais": 243,
+      "descripcion": "Gigantes demoníacos de las montañas del Cáucaso que acumulan tesoros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 246,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 243,
+      "descripcion": "Ave mítica que posa en el Árbol de la Vida, símbolo de curación y renacimiento."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 248,
+    "fields": {
+      "titulo": "Behula y Lakhindar",
+      "pais": 247,
+      "descripcion": "Historia épica de amor y devoción donde una esposa revive a su esposo tras la mordedura de una serpiente."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 249,
+    "fields": {
+      "titulo": "Rakshasa",
+      "pais": 247,
+      "descripcion": "Demonios cambiaformas del bosque de Sundarbans que engañan a los viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 250,
+    "fields": {
+      "titulo": "Nishi",
+      "pais": 247,
+      "descripcion": "Espíritu femenino que llama a los hombres por su nombre en la noche para extraviarlos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 252,
+    "fields": {
+      "titulo": "Los Jinn del Golfo",
+      "pais": 251,
+      "descripcion": "Espíritus marinos del golfo Pérsico que protegen los barcos pesqueros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 253,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 251,
+      "descripcion": "Pez cósmico que sostiene la tierra, mencionado en las leyendas de las Mil y Una Noches."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 255,
+    "fields": {
+      "titulo": "Los Nats",
+      "pais": 254,
+      "descripcion": "Espíritus ancestrales que habitan en palacios, árboles y montañas de Birmania."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 256,
+    "fields": {
+      "titulo": "Belu",
+      "pais": 254,
+      "descripcion": "Ogros gigantes que devoran humanos y deben ser apaciguados con ofrendas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 257,
+    "fields": {
+      "titulo": "Galon",
+      "pais": 254,
+      "descripcion": "Ave mitológica birmana, versión del Garuda que lucha contra las serpientes Naga."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 259,
+    "fields": {
+      "titulo": "Orang Minyak",
+      "pais": 258,
+      "descripcion": "Hombre aceitoso que se desliza por las ventanas para violar doncellas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 260,
+    "fields": {
+      "titulo": "Hantu",
+      "pais": 258,
+      "descripcion": "Fantasmas de la selva de Brunéi que acechan a los leñadores solitarios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 261,
+    "fields": {
+      "titulo": "Pontianak",
+      "pais": 258,
+      "descripcion": "Espíritu femenino que nace de mujeres muertas en parto, vengativa y letal."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 263,
+    "fields": {
+      "titulo": "Druk",
+      "pais": 262,
+      "descripcion": "Dragón de trueno de la mitología butanesa, protector del reino del Himalaya."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 264,
+    "fields": {
+      "titulo": "Yeti",
+      "pais": 262,
+      "descripcion": "Mítica criatura de las nieves que habita en los glaciares del Himalaya."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 265,
+    "fields": {
+      "titulo": "Deidades protectoras de las montañas",
+      "pais": 262,
+      "descripcion": "Espíritus guardianes de los picos sagrados que velan por las aldeas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 267,
+    "fields": {
+      "titulo": "Neang Neak",
+      "pais": 266,
+      "descripcion": "Princesa serpiente Naga, madre del pueblo camboyano y fundadora del linaje real."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 268,
+    "fields": {
+      "titulo": "Preah Ko Preah Keo",
+      "pais": 266,
+      "descripcion": "Hermanos divinos que protegieron Angkor con sus poderes sobrenaturales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 269,
+    "fields": {
+      "titulo": "Arak",
+      "pais": 266,
+      "descripcion": "Espíritus guardianes femeninos que protegen templos y hogares en Camboya."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 271,
+    "fields": {
+      "titulo": "Umm Al Duwais",
+      "pais": 270,
+      "descripcion": "Demonio femenino del desierto que seduce a los hombres en las dunas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 272,
+    "fields": {
+      "titulo": "Los Jinn del desierto",
+      "pais": 270,
+      "descripcion": "Espíritus de fuego que habitan en los wadis y pozos de la península."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 273,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 270,
+      "descripcion": "Colosal pez que sostiene la tierra firme bajo los mares."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 275,
+    "fields": {
+      "titulo": "El Rey Mono",
+      "pais": 274,
+      "descripcion": "Sun Wukong, el intrépido mono guerrero de la Peregrinación al Oeste, maestro de las 72 transformaciones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 276,
+    "fields": {
+      "titulo": "Nüwa",
+      "pais": 274,
+      "descripcion": "Diosa creadora que moldeó a la humanidad con barro amarillo y reparó el cielo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 277,
+    "fields": {
+      "titulo": "El Dragón Chino",
+      "pais": 274,
+      "descripcion": "Ser benévolo de escamas y cuernos, señor de las aguas y la fertilidad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 278,
+    "fields": {
+      "titulo": "El Zorro de Nueve Colas",
+      "pais": 274,
+      "descripcion": "Huli Jing, espíritu zorro seductor que puede bendecir o maldecir a los humanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 279,
+    "fields": {
+      "titulo": "Chang'e",
+      "pais": 274,
+      "descripcion": "Diosa de la luna que bebió el elixir de la inmortalidad y flotó al satélite."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 281,
+    "fields": {
+      "titulo": "Dokkebi",
+      "pais": 280,
+      "descripcion": "Duendes traviesos de la mitología coreana que juegan bromas y conceden deseos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 282,
+    "fields": {
+      "titulo": "Gumiho",
+      "pais": 280,
+      "descripcion": "Zorro de nueve colas que seduce a los hombres para devorar sus corazones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 283,
+    "fields": {
+      "titulo": "Haechi",
+      "pais": 280,
+      "descripcion": "Criatura león guardiana que protege la justicia y quema a los malvados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 285,
+    "fields": {
+      "titulo": "Gumiho",
+      "pais": 284,
+      "descripcion": "Mítico zorro de nueve colas que vive mil años y puede transformarse en mujer."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 286,
+    "fields": {
+      "titulo": "Dokkebi",
+      "pais": 284,
+      "descripcion": "Goblin coreano de un solo cuerno que premia a los bondadosos y castiga a los malos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 287,
+    "fields": {
+      "titulo": "Cheonyeo Gwishin",
+      "pais": 284,
+      "descripcion": "Fantasma de doncella soltera que vaga buscando justicia por su muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 288,
+    "fields": {
+      "titulo": "Haechi",
+      "pais": 284,
+      "descripcion": "Bestia guardiana de Seúl que protege la ciudad del mal y los incendios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 289,
+    "fields": {
+      "titulo": "Bulgasari",
+      "pais": 284,
+      "descripcion": "Monstruo devorador de metales creado por un monje para escapar de la pobreza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 291,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 290,
+      "descripcion": "Espíritus de fuego del desierto que habitan en palacios abandonados y fuentes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 292,
+    "fields": {
+      "titulo": "Umm Al Duwais",
+      "pais": 290,
+      "descripcion": "Súcubo del desierto que danza en las dunas para atraer a los viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 293,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 290,
+      "descripcion": "Pez colosal de la cosmología islámica que sostiene la tierra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 295,
+    "fields": {
+      "titulo": "Aswang",
+      "pais": 294,
+      "descripcion": "Vampiro cambiaformas filipino que prefiere devorar embarazadas y niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 296,
+    "fields": {
+      "titulo": "Manananggal",
+      "pais": 294,
+      "descripcion": "Bruja que se parte por la mitad y vuela con alas de murciélago en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 297,
+    "fields": {
+      "titulo": "Kapre",
+      "pais": 294,
+      "descripcion": "Gigante oscuro que fuma tabaco y habita en grandes árboles, protector de la naturaleza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 298,
+    "fields": {
+      "titulo": "Tikbalang",
+      "pais": 294,
+      "descripcion": "Criatura con cabeza y patas de caballo que extravía a los viajeros en el bosque."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 299,
+    "fields": {
+      "titulo": "Diwata",
+      "pais": 294,
+      "descripcion": "Espíritus guardianes de las montañas y los mares que bendicen la naturaleza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 301,
+    "fields": {
+      "titulo": "Rakshasa",
+      "pais": 300,
+      "descripcion": "Demonios devoradores de hombres que cambian de forma al anochecer."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 302,
+    "fields": {
+      "titulo": "Naga",
+      "pais": 300,
+      "descripcion": "Semidioses serpiente que habitan en el inframundo y protegen tesoros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 303,
+    "fields": {
+      "titulo": "Vetala",
+      "pais": 300,
+      "descripcion": "Espíritu que posee cadáveres y habita en los campos de cremación."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 304,
+    "fields": {
+      "titulo": "Yaksha",
+      "pais": 300,
+      "descripcion": "Espíritus de la naturaleza guardianes de tesoros escondidos en bosques."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 305,
+    "fields": {
+      "titulo": "Garuda",
+      "pais": 300,
+      "descripcion": "Rey de las aves, vehículo del dios Vishnú, enemigo eterno de las serpientes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 307,
+    "fields": {
+      "titulo": "Nyi Roro Kidul",
+      "pais": 306,
+      "descripcion": "Reina del océano Índico, espíritu poderoso de las playas del sur de Java."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 308,
+    "fields": {
+      "titulo": "Kuntilanak",
+      "pais": 306,
+      "descripcion": "Fantasma de mujer muerta en parto que acecha en los árboles de kapok."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 309,
+    "fields": {
+      "titulo": "Leak",
+      "pais": 306,
+      "descripcion": "Bruja balinesa con lengua larga que vuela en busca de bebés."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 310,
+    "fields": {
+      "titulo": "Orang Bunian",
+      "pais": 306,
+      "descripcion": "Gente invisible que habita en reinos paralelos del bosque indonesio."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 311,
+    "fields": {
+      "titulo": "Wewe Gombel",
+      "pais": 306,
+      "descripcion": "Espíritu femenino que secuestra niños descuidados para criarlos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 313,
+    "fields": {
+      "titulo": "Gilgamesh",
+      "pais": 312,
+      "descripcion": "Rey semidiós de Uruk que buscó la inmortalidad tras la muerte de Enkidu."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 314,
+    "fields": {
+      "titulo": "Humbaba",
+      "pais": 312,
+      "descripcion": "Guardián monstruoso del bosque de cedros, derrotado por Gilgamesh."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 315,
+    "fields": {
+      "titulo": "Anzû",
+      "pais": 312,
+      "descripcion": "Ave tormenta gigante que robó la Tablilla de los Destinos a los dioses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 316,
+    "fields": {
+      "titulo": "Pazuzu",
+      "pais": 312,
+      "descripcion": "Demonio alado de cabeza de león, señor de los vientos del suroeste."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 318,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 317,
+      "descripcion": "Ave mítica del Shahnameh que cría al héroe Zal y otorga plumas curativas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 319,
+    "fields": {
+      "titulo": "Div",
+      "pais": 317,
+      "descripcion": "Demonios del Zoroastrismo que siembran el caos y la oscuridad en el mundo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 320,
+    "fields": {
+      "titulo": "Peri",
+      "pais": 317,
+      "descripcion": "Criaturas aladas bondadosas descendientes de ángeles caídos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 321,
+    "fields": {
+      "titulo": "Zahhak",
+      "pais": 317,
+      "descripcion": "Rey tirano con serpientes en los hombros que devoran cerebros humanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 323,
+    "fields": {
+      "titulo": "Kitsune",
+      "pais": 322,
+      "descripcion": "Zorro espiritual de múltiples colas, mensajero de Inari y maestro del engaño."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 324,
+    "fields": {
+      "titulo": "Kappa",
+      "pais": 322,
+      "descripcion": "Duende acuático con caparazón que secuestra niños y reta a sumo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 325,
+    "fields": {
+      "titulo": "Tengu",
+      "pais": 322,
+      "descripcion": "Criatura mitad humano mitad ave, guerrero orgulloso de las montañas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 326,
+    "fields": {
+      "titulo": "Yuki-onna",
+      "pais": 322,
+      "descripcion": "Mujer de nieve que aparece en tormentas invernales para congelar viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 327,
+    "fields": {
+      "titulo": "Oni",
+      "pais": 322,
+      "descripcion": "Demonios cornudos de colores brillantes que castigan a los malvados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 329,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 328,
+      "descripcion": "Espíritus que habitan en Petra y las ruinas nabateas del desierto jordano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 330,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 328,
+      "descripcion": "Demonio devorador de tumbas que merodea los cañones del Wadi Rum."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 331,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 328,
+      "descripcion": "Pez cósmico de las leyendas beduinas que sostiene la tierra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 333,
+    "fields": {
+      "titulo": "Albasty",
+      "pais": 332,
+      "descripcion": "Demonio femenino que ataca a mujeres embarazadas y roba pulmones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 334,
+    "fields": {
+      "titulo": "Samruk",
+      "pais": 332,
+      "descripcion": "Ave sagrada que anida en el Árbol de la Vida, renovadora del mundo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 335,
+    "fields": {
+      "titulo": "Zheztyrnak",
+      "pais": 332,
+      "descripcion": "Bruja con garras de cobre que devora viajeros en la estepa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 337,
+    "fields": {
+      "titulo": "Alp Karakush",
+      "pais": 336,
+      "descripcion": "Ave gigante de los cielos kirguises que lucha contra dragones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 338,
+    "fields": {
+      "titulo": "Jalmauz Kempir",
+      "pais": 336,
+      "descripcion": "Anciana caníbal de la yurta que devora niños desobedientes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 339,
+    "fields": {
+      "titulo": "Suu Eezi",
+      "pais": 336,
+      "descripcion": "Espíritu maestro del agua que protege los ríos y lagos de montaña."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 341,
+    "fields": {
+      "titulo": "Umm Al Duwais",
+      "pais": 340,
+      "descripcion": "Demonio femenino del desierto que conduce a los hombres a la perdición."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 342,
+    "fields": {
+      "titulo": "Jinn del desierto",
+      "pais": 340,
+      "descripcion": "Espíritus que protegen los pozos de agua y los tesoros enterrados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 343,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 340,
+      "descripcion": "Pez titánico de la cosmología árabe que soporta el mundo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 345,
+    "fields": {
+      "titulo": "Naga",
+      "pais": 344,
+      "descripcion": "Serpiente divina del Mekong que escupe bolas de fuego cada año."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 346,
+    "fields": {
+      "titulo": "Phi Pop",
+      "pais": 344,
+      "descripcion": "Espíritu devorador de entrañas que posee a los humanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 347,
+    "fields": {
+      "titulo": "Phi Krasue",
+      "pais": 344,
+      "descripcion": "Cabeza flotante con vísceras colgantes que vaga en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 349,
+    "fields": {
+      "titulo": "Adonis",
+      "pais": 348,
+      "descripcion": "Bello joven fenicio amado por Afrodita, cuya sangre tiñó los ríos del Líbano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 350,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 348,
+      "descripcion": "Espíritus que habitan en los cedros milenarios y las ruinas fenicias."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 351,
+    "fields": {
+      "titulo": "Ave Fénix",
+      "pais": 348,
+      "descripcion": "Ave inmortal de la tradición fenicia que renace de sus cenizas en Biblos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 353,
+    "fields": {
+      "titulo": "Pontianak",
+      "pais": 352,
+      "descripcion": "Vampiro femenino que seduce hombres con su voz y los mata con uñas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 354,
+    "fields": {
+      "titulo": "Orang Minyak",
+      "pais": 352,
+      "descripcion": "Ser humanoide escurridizo que viola mujeres en las aldeas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 355,
+    "fields": {
+      "titulo": "Toyol",
+      "pais": 352,
+      "descripcion": "Bebé zombi invocado por hechiceros para robar riquezas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 356,
+    "fields": {
+      "titulo": "Penanggalan",
+      "pais": 352,
+      "descripcion": "Cabeza femenina voladora con órganos colgantes que chupa sangre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 357,
+    "fields": {
+      "titulo": "Hantu Raya",
+      "pais": 352,
+      "descripcion": "Gran espíritu guardián que sirve a los brujos malayos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 359,
+    "fields": {
+      "titulo": "Rannamaari",
+      "pais": 358,
+      "descripcion": "Demonio marino que exigía doncellas vírgenes hasta ser vencido por un santo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 360,
+    "fields": {
+      "titulo": "Jinn de las islas",
+      "pais": 358,
+      "descripcion": "Espíritus que habitan en los arrecifes de coral del océano Índico."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 361,
+    "fields": {
+      "titulo": "Furēta",
+      "pais": 358,
+      "descripcion": "Espíritu fantasma que emerge de los cocoteros en las noches de tormenta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 363,
+    "fields": {
+      "titulo": "Olgoi-Khorkhoi",
+      "pais": 362,
+      "descripcion": "Gusano de la muerte del desierto de Gobi que mata con descargas eléctricas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 364,
+    "fields": {
+      "titulo": "Garuda mongol",
+      "pais": 362,
+      "descripcion": "Ave divina de la mitología budista mongola, símbolo de poder celestial."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 365,
+    "fields": {
+      "titulo": "Erlik Khan",
+      "pais": 362,
+      "descripcion": "Señor del inframundo en el chamanismo mongol, juez de las almas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 367,
+    "fields": {
+      "titulo": "Yeti",
+      "pais": 366,
+      "descripcion": "Mítico abominable hombre de las nieves que protege los glaciares del Himalaya."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 368,
+    "fields": {
+      "titulo": "Lakhey",
+      "pais": 366,
+      "descripcion": "Demonio con colmillos que danza en las calles de Katmandú durante el festival Indra Jatra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 369,
+    "fields": {
+      "titulo": "Kichkandi",
+      "pais": 366,
+      "descripcion": "Fantasma femenino delgado que acecha en los callejones oscuros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 370,
+    "fields": {
+      "titulo": "Nagas",
+      "pais": 366,
+      "descripcion": "Serpientes divinas que protegen los ríos y lagos sagrados del valle."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 372,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 371,
+      "descripcion": "Espíritus del desierto que habitan en los castillos de barro de Omán."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 373,
+    "fields": {
+      "titulo": "Bahamut",
+      "pais": 371,
+      "descripcion": "Pez cósmico de la tradición marina omaní que causa terremotos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 374,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 371,
+      "descripcion": "Criatura carroñera de las montañas de Dhofar que ataca a los incautos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 376,
+    "fields": {
+      "titulo": "Peri",
+      "pais": 375,
+      "descripcion": "Seres alados que protegen los valles del norte de Pakistán."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 377,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 375,
+      "descripcion": "Espíritus del fuego que habitan en las montañas de Karakórum."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 378,
+    "fields": {
+      "titulo": "Churel",
+      "pais": 375,
+      "descripcion": "Fantasma vengativo de mujer muerta trágicamente que seduce viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 379,
+    "fields": {
+      "titulo": "Div",
+      "pais": 375,
+      "descripcion": "Demonios gigantes de las leyendas del valle de Hunza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 381,
+    "fields": {
+      "titulo": "Pontianak",
+      "pais": 380,
+      "descripcion": "Espíritu femenino que habita en los árboles tropicales de la isla."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 382,
+    "fields": {
+      "titulo": "Toyol",
+      "pais": 380,
+      "descripcion": "Pequeño espíritu bebé usado por hechiceros para hurtar."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 383,
+    "fields": {
+      "titulo": "Orang Bunian",
+      "pais": 380,
+      "descripcion": "Gente invisible que cohabita el mundo en reinos paralelos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 384,
+    "fields": {
+      "titulo": "Hantu",
+      "pais": 380,
+      "descripcion": "Fantasmas locales de la tradición malaya singapurense."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 386,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 385,
+      "descripcion": "Demonio del desierto sirio que devora cadáveres de las antiguas ruinas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 387,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 385,
+      "descripcion": "Espíritus que moran en los castillos cruzados de Siria."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 388,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 385,
+      "descripcion": "Ave mítica que aparece en la literatura siria medieval."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 390,
+    "fields": {
+      "titulo": "Naga",
+      "pais": 389,
+      "descripcion": "Serpientes divinas que protegen los tesoros de los antiguos reinos de Ceilán."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 391,
+    "fields": {
+      "titulo": "Mahasona",
+      "pais": 389,
+      "descripcion": "Demonio del cementerio que causa enfermedades y pesadillas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 392,
+    "fields": {
+      "titulo": "Riri Yaka",
+      "pais": 389,
+      "descripcion": "Demonio de la sangre que castiga a quienes derraman sangre inocente."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 393,
+    "fields": {
+      "titulo": "Kinduri",
+      "pais": 389,
+      "descripcion": "Ser fantasma que mecía a los bebés en las hojas de palma."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 395,
+    "fields": {
+      "titulo": "Mae Nak Phra Khanong",
+      "pais": 394,
+      "descripcion": "Fantasma más famoso de Tailandia, mujer que murió en parto y esperó a su esposo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 396,
+    "fields": {
+      "titulo": "Naga",
+      "pais": 394,
+      "descripcion": "Serpiente divina del Mekong que escupe bolas de fuego en festivales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 397,
+    "fields": {
+      "titulo": "Phi Krasue",
+      "pais": 394,
+      "descripcion": "Cabeza flotante femenina con entrañas colgantes que come desechos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 398,
+    "fields": {
+      "titulo": "Phi Pop",
+      "pais": 394,
+      "descripcion": "Espíritu devorador que posee cuerpos y consume sus órganos internos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 399,
+    "fields": {
+      "titulo": "Garuda",
+      "pais": 394,
+      "descripcion": "Ave mitológica guardian, emblema real de Tailandia."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 401,
+    "fields": {
+      "titulo": "Peri",
+      "pais": 400,
+      "descripcion": "Criaturas aladas de la mitología persa que protegen las montañas de Pamir."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 402,
+    "fields": {
+      "titulo": "Div",
+      "pais": 400,
+      "descripcion": "Demonios de las cavernas que custodian tesoros ocultos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 403,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 400,
+      "descripcion": "Ave mítica del Shahnameh que guía a los héroes tayikos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 405,
+    "fields": {
+      "titulo": "El cocodrilo ancestral",
+      "pais": 404,
+      "descripcion": "Lafaek, el cocodrilo sagrado que formó la isla de Timor con su cuerpo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 406,
+    "fields": {
+      "titulo": "Bei Malae",
+      "pais": 404,
+      "descripcion": "Espíritu del océano que protege a los pescadores timorenses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 407,
+    "fields": {
+      "titulo": "Espíritu de la montaña Ramelau",
+      "pais": 404,
+      "descripcion": "Entidad guardiana del pico más alto de Timor Oriental."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 409,
+    "fields": {
+      "titulo": "Div",
+      "pais": 408,
+      "descripcion": "Gigantes del desierto de Karakum que aterrorizan las caravanas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 410,
+    "fields": {
+      "titulo": "Peri",
+      "pais": 408,
+      "descripcion": "Seres alados benevolentes del folclore turcomano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 411,
+    "fields": {
+      "titulo": "Ajdarha",
+      "pais": 408,
+      "descripcion": "Dragón de las leyendas turcomanas que escupe fuego."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 413,
+    "fields": {
+      "titulo": "Shahmaran",
+      "pais": 412,
+      "descripcion": "Reina serpiente de la ciudad sumergida de Mardin, sabia y milenaria."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 414,
+    "fields": {
+      "titulo": "Karakoncolos",
+      "pais": 412,
+      "descripcion": "Criatura del solsticio de invierno que ataca a quienes salen de noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 415,
+    "fields": {
+      "titulo": "Tepegöz",
+      "pais": 412,
+      "descripcion": "Gigante tuerto de la epopeya de Dede Korkut, devorador de guerreros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 416,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 412,
+      "descripcion": "Ave colosal que habita en el monte Ağrı y posee sabiduría divina."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 417,
+    "fields": {
+      "titulo": "Alkarısı",
+      "pais": 412,
+      "descripcion": "Demonio femenino que ataca a mujeres posparto en el folclore turco."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 419,
+    "fields": {
+      "titulo": "Simurgh",
+      "pais": 418,
+      "descripcion": "Ave benevolente del Shahnameh que habita en las montañas de Zeravshan."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 420,
+    "fields": {
+      "titulo": "Div",
+      "pais": 418,
+      "descripcion": "Demonios de las rutas de seda que atacan a los mercaderes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 421,
+    "fields": {
+      "titulo": "Peri",
+      "pais": 418,
+      "descripcion": "Espíritus femeninos alados que guían a los peregrinos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 422,
+    "fields": {
+      "titulo": "Albasti",
+      "pais": 418,
+      "descripcion": "Demonio rojizo del desierto que ahoga a los bañistas en canales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 424,
+    "fields": {
+      "titulo": "Âu Cơ y Lạc Long Quân",
+      "pais": 423,
+      "descripcion": "Padres míticos del pueblo vietnamita, hada y dragón que engendraron cien hijos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 425,
+    "fields": {
+      "titulo": "Kim Quy",
+      "pais": 423,
+      "descripcion": "Tortuga dorada divina que entregó la espada mágica al rey Lê Lợi."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 426,
+    "fields": {
+      "titulo": "Sơn Tinh y Thủy Tinh",
+      "pais": 423,
+      "descripcion": "Dios de la montaña y dios del agua en eterna lucha por una princesa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 427,
+    "fields": {
+      "titulo": "Ma Da",
+      "pais": 423,
+      "descripcion": "Espíritu fantasma que habita en los bosques de bambú del delta del Mekong."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 429,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 428,
+      "descripcion": "Espíritus de fuego que protegen los antiguos templos sabeos de Yemen."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 430,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 428,
+      "descripcion": "Demonio carroñero de las montañas yemeníes que ataca viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 431,
+    "fields": {
+      "titulo": "Roc",
+      "pais": 428,
+      "descripcion": "Ave colosal del océano Índico que anida en el archipiélago de Socotra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 433,
+    "fields": {
+      "titulo": "Rozafa",
+      "pais": 432,
+      "descripcion": "Mujer sacrificada en los cimientos del castillo de Shkodër para que perdurara."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 434,
+    "fields": {
+      "titulo": "Zana",
+      "pais": 432,
+      "descripcion": "Hadas de las montañas albanesas, protectoras de los pastores y los bosques."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 435,
+    "fields": {
+      "titulo": "Ora",
+      "pais": 432,
+      "descripcion": "Espíritus guardianes del destino que protegen a cada persona desde el nacimiento."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 437,
+    "fields": {
+      "titulo": "Lorelei",
+      "pais": 436,
+      "descripcion": "Ninfa del Rin que con su canto hace naufragar a los marineros en las rocas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 438,
+    "fields": {
+      "titulo": "El flautista de Hamelín",
+      "pais": 436,
+      "descripcion": "Músico misterioso que liberó a Hamelín de ratas y luego se llevó a los niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 439,
+    "fields": {
+      "titulo": "El Rey de los Alisos",
+      "pais": 436,
+      "descripcion": "Erlkönig, espíritu mortal del bosque que acecha a los niños en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 440,
+    "fields": {
+      "titulo": "Frau Holle",
+      "pais": 436,
+      "descripcion": "Dama de la nieve que premia a los trabajadores y castiga a los perezosos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 441,
+    "fields": {
+      "titulo": "Rübezahl",
+      "pais": 436,
+      "descripcion": "Gigante travieso de las montañas de los Gigantes, señor de las tormentas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 443,
+    "fields": {
+      "titulo": "La Dama Blanca",
+      "pais": 442,
+      "descripcion": "Fantasma de una princesa que vaga por los valles de Andorra en luna llena."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 444,
+    "fields": {
+      "titulo": "Els Menairons",
+      "pais": 442,
+      "descripcion": "Pequeños duendes del bosque andorrano que ayudan a los pastores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 446,
+    "fields": {
+      "titulo": "Krampus",
+      "pais": 445,
+      "descripcion": "Bestia peluda que castiga a los niños malos en la temporada de Adviento."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 447,
+    "fields": {
+      "titulo": "Frau Perchta",
+      "pais": 445,
+      "descripcion": "Bruja de la Epifanía que abre vientres de los mentirosos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 448,
+    "fields": {
+      "titulo": "Basilisco de Viena",
+      "pais": 445,
+      "descripcion": "Gallina con cola de serpiente que aterrorizó Viena con su mirada mortal."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 450,
+    "fields": {
+      "titulo": "Lange Wapper",
+      "pais": 449,
+      "descripcion": "Gigante cambiaformas de Amberes que asusta a borrachos y niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 451,
+    "fields": {
+      "titulo": "Kludde",
+      "pais": 449,
+      "descripcion": "Perro negro gigante con cadenas que acecha en los bosques flamencos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 452,
+    "fields": {
+      "titulo": "Dama Blanca de Amberes",
+      "pais": 449,
+      "descripcion": "Fantasma de una mujer noble que protege las murallas medievales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 454,
+    "fields": {
+      "titulo": "Domovói",
+      "pais": 453,
+      "descripcion": "Espíritu del hogar que protege la casa y la familia si es respetado."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 455,
+    "fields": {
+      "titulo": "Rusalka",
+      "pais": 453,
+      "descripcion": "Espíritu acuático femenino que seduce hombres en los lagos de Bielorrusia."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 456,
+    "fields": {
+      "titulo": "Leshy",
+      "pais": 453,
+      "descripcion": "Señor del bosque que extravía a los cazadores para proteger los animales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 458,
+    "fields": {
+      "titulo": "Vila",
+      "pais": 457,
+      "descripcion": "Hada de las montañas dinares que cura heridos y protege la naturaleza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 459,
+    "fields": {
+      "titulo": "Drekavac",
+      "pais": 457,
+      "descripcion": "Criatura chillona nacida de niños no bautizados que aterra los pueblos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 460,
+    "fields": {
+      "titulo": "Mora",
+      "pais": 457,
+      "descripcion": "Pesadilla que oprime el pecho de los durmientes en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 462,
+    "fields": {
+      "titulo": "Samodiva",
+      "pais": 461,
+      "descripcion": "Ninfa del bosque de larga cabellera que danza en los claros y seduce pastores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 463,
+    "fields": {
+      "titulo": "Lamia",
+      "pais": 461,
+      "descripcion": "Monstruo serpentino de los lagos que devora niños y mujeres."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 464,
+    "fields": {
+      "titulo": "Zmey",
+      "pais": 461,
+      "descripcion": "Dragón de múltiples cabezas que protege las cosechas y doncellas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 466,
+    "fields": {
+      "titulo": "Digenis Akritas",
+      "pais": 465,
+      "descripcion": "Héroe bizantino que lanzaba rocas gigantes desde las montañas de Chipre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 467,
+    "fields": {
+      "titulo": "Afrodita de Chipre",
+      "pais": 465,
+      "descripcion": "Diosa del amor nacida de la espuma del mar en la costa de Pafos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 468,
+    "fields": {
+      "titulo": "Lamia",
+      "pais": 465,
+      "descripcion": "Monstruo devorador de niños que habita en las cuevas chipriotas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 470,
+    "fields": {
+      "titulo": "Vila",
+      "pais": 469,
+      "descripcion": "Hada croata protectora de los bosques y las fuentes de agua."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 471,
+    "fields": {
+      "titulo": "Mora",
+      "pais": 469,
+      "descripcion": "Espíritu nocturno que causa pesadillas oprimiendo el pecho de las personas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 472,
+    "fields": {
+      "titulo": "Veles",
+      "pais": 469,
+      "descripcion": "Dios eslavo del inframundo y la fertilidad, señor de los ríos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 474,
+    "fields": {
+      "titulo": "Elfos daneses",
+      "pais": 473,
+      "descripcion": "Seres mágicos que bailan en círculos en los prados y bosques daneses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 475,
+    "fields": {
+      "titulo": "Nisse",
+      "pais": 473,
+      "descripcion": "Duende navideño guardián de las granjas que juega bromas a los granjeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 476,
+    "fields": {
+      "titulo": "Draugen",
+      "pais": 473,
+      "descripcion": "Fantasma de marinero ahogado que presagia tormentas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 477,
+    "fields": {
+      "titulo": "Helhest",
+      "pais": 473,
+      "descripcion": "Caballo de tres patas que anuncia muerte cuando aparece en las aldeas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 479,
+    "fields": {
+      "titulo": "Vodník",
+      "pais": 478,
+      "descripcion": "Espíritu acuático que ahoga a los incautos y guarda almas en tazas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 480,
+    "fields": {
+      "titulo": "Rusalka",
+      "pais": 478,
+      "descripcion": "Ninfa de los lagos que emerge cantando en las noches de luna."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 481,
+    "fields": {
+      "titulo": "Polednica",
+      "pais": 478,
+      "descripcion": "Fantasma del mediodía que causa insolación a quienes trabajan bajo el sol."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 483,
+    "fields": {
+      "titulo": "Zlatorog",
+      "pais": 482,
+      "descripcion": "Íbice de cuernos dorados que guarda un tesoro en el monte Triglav."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 484,
+    "fields": {
+      "titulo": "Kurent",
+      "pais": 482,
+      "descripcion": "Dios eslavo de la fertilidad, representado con máscara peluda y campanas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 485,
+    "fields": {
+      "titulo": "Povodni Mož",
+      "pais": 482,
+      "descripcion": "Hombre del agua que seduce mujeres en los lagos de Bled."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 487,
+    "fields": {
+      "titulo": "La Santa Compaña",
+      "pais": 486,
+      "descripcion": "Procesión de almas en pena que cruza los pueblos gallegos anunciando muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 488,
+    "fields": {
+      "titulo": "El Hombre Pez de Liérganes",
+      "pais": 486,
+      "descripcion": "Joven que se transformó en pez y fue capturado en la ría de Bilbao."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 489,
+    "fields": {
+      "titulo": "La Encantada",
+      "pais": 486,
+      "descripcion": "Mora encantada que guarda tesoros moriscos en castillos y cuevas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 490,
+    "fields": {
+      "titulo": "El Coco",
+      "pais": 486,
+      "descripcion": "Ser oscuro que se lleva a los niños que no duermen, el viejo del saco."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 491,
+    "fields": {
+      "titulo": "Trasgu",
+      "pais": 486,
+      "descripcion": "Duende asturiano ruidoso que mueve objetos y hace travesuras nocturnas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 493,
+    "fields": {
+      "titulo": "Kratt",
+      "pais": 492,
+      "descripcion": "Ser hecho de paja y objetos robados que trabaja sin descanso para su dueño."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 494,
+    "fields": {
+      "titulo": "Vanapagan",
+      "pais": 492,
+      "descripcion": "Gigante estonio de gran fuerza pero poca inteligencia, vencido siempre por el ingenio."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 495,
+    "fields": {
+      "titulo": "Suur Tõll",
+      "pais": 492,
+      "descripcion": "Gigante benevolente que protegió la isla de Saaremaa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 497,
+    "fields": {
+      "titulo": "Väinämöinen",
+      "pais": 496,
+      "descripcion": "Sabio anciano y cantor de runas del Kalevala, creador del mundo con su voz."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 498,
+    "fields": {
+      "titulo": "Louhi",
+      "pais": 496,
+      "descripcion": "Bruja del norte de Pohjola, dueña del Sampo mágico."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 499,
+    "fields": {
+      "titulo": "Hiisi",
+      "pais": 496,
+      "descripcion": "Espíritu maligno del bosque que engaña a los viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 500,
+    "fields": {
+      "titulo": "Iku-Turso",
+      "pais": 496,
+      "descripcion": "Monstruo marino de los mares finlandeses que causa tempestades."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 502,
+    "fields": {
+      "titulo": "La Bestia de Gévaudan",
+      "pais": 501,
+      "descripcion": "Criatura lobuna que aterrorizó la provincia de Gévaudan devorando cien personas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 503,
+    "fields": {
+      "titulo": "Melusina",
+      "pais": 501,
+      "descripcion": "Hada serpiente que se casó con un conde con la condición de no verla los sábados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 504,
+    "fields": {
+      "titulo": "Tarasca",
+      "pais": 501,
+      "descripcion": "Dragón del Ródano que aterrorizaba Tarascón hasta ser domado por Santa Marta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 505,
+    "fields": {
+      "titulo": "Dama Blanca",
+      "pais": 501,
+      "descripcion": "Fantasma de mujer que aparece en castillos para anunciar muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 506,
+    "fields": {
+      "titulo": "Gargantúa",
+      "pais": 501,
+      "descripcion": "Gigante de gran apetito, héroe de la literatura popular francesa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 508,
+    "fields": {
+      "titulo": "Amirani",
+      "pais": 507,
+      "descripcion": "Héroe semidiós georgiano encadenado a una montaña por desafiar a los dioses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 509,
+    "fields": {
+      "titulo": "Devi",
+      "pais": 507,
+      "descripcion": "Gigantes de las montañas del Cáucaso que lanzan rocas y causan avalanchas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 510,
+    "fields": {
+      "titulo": "Ali",
+      "pais": 507,
+      "descripcion": "Demonios femeninos del bosque que seducen a los pastores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 512,
+    "fields": {
+      "titulo": "La Medusa",
+      "pais": 511,
+      "descripcion": "Gorgona de serpientes en vez de cabello que convertía en piedra a quien la mirara."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 513,
+    "fields": {
+      "titulo": "El Minotauro",
+      "pais": 511,
+      "descripcion": "Monstruo mitad hombre mitad toro encerrado en el laberinto de Creta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 514,
+    "fields": {
+      "titulo": "La Hidra de Lerna",
+      "pais": 511,
+      "descripcion": "Serpiente de múltiples cabezas que regeneraba dos por cada una cortada."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 515,
+    "fields": {
+      "titulo": "Caribdis y Escila",
+      "pais": 511,
+      "descripcion": "Monstruos marinos gemelos que devoraban barcos en el estrecho de Mesina."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 516,
+    "fields": {
+      "titulo": "Pegaso",
+      "pais": 511,
+      "descripcion": "Caballo alado nacido de la sangre de Medusa, símbolo de inspiración poética."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 518,
+    "fields": {
+      "titulo": "Lidérc",
+      "pais": 517,
+      "descripcion": "Demonio incubo que oprime el pecho y causa pesadillas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 519,
+    "fields": {
+      "titulo": "Tündér",
+      "pais": 517,
+      "descripcion": "Hadas húngaras protectoras de los bosques y las aguas termales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 520,
+    "fields": {
+      "titulo": "Garabonciás",
+      "pais": 517,
+      "descripcion": "Mago erudito que controla tormentas y vuela en forma de dragón."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 522,
+    "fields": {
+      "titulo": "Banshee",
+      "pais": 521,
+      "descripcion": "Mujer que llora anunciando la muerte inminente de un familiar."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 523,
+    "fields": {
+      "titulo": "Leprechaun",
+      "pais": 521,
+      "descripcion": "Duende zapatero de barba roja que esconde su olla de oro al final del arcoíris."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 524,
+    "fields": {
+      "titulo": "Púca",
+      "pais": 521,
+      "descripcion": "Cambiaformas negro que asusta viajeros pero también da consejos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 525,
+    "fields": {
+      "titulo": "Dullahan",
+      "pais": 521,
+      "descripcion": "Jinete sin cabeza que porta su cabeza bajo el brazo, heraldo de muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 526,
+    "fields": {
+      "titulo": "Selkie",
+      "pais": 521,
+      "descripcion": "Foca que muda su piel para convertirse en humana en tierra firme."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 528,
+    "fields": {
+      "titulo": "Huldufólk",
+      "pais": 527,
+      "descripcion": "Pueblo oculto que habita en las rocas de Islandia, elfos invisibles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 529,
+    "fields": {
+      "titulo": "Yule Lads",
+      "pais": 527,
+      "descripcion": "Trece duendes navideños que bajan de las montañas a dejar regalos o podridas patatas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 530,
+    "fields": {
+      "titulo": "Grýla",
+      "pais": 527,
+      "descripcion": "Giganta caníbal que baja a la ciudad a cocinar niños desobedientes en su caldero."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 531,
+    "fields": {
+      "titulo": "Gato de Yule",
+      "pais": 527,
+      "descripcion": "Gato gigante que devora a quienes no reciben ropa nueva en Navidad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 533,
+    "fields": {
+      "titulo": "Befana",
+      "pais": 532,
+      "descripcion": "Bruja buena que vuela en escoba y llena de dulces las medias en Epifanía."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 534,
+    "fields": {
+      "titulo": "Tarantasio",
+      "pais": 532,
+      "descripcion": "Dragón del lago Gerundo que aterrorizó Milán en la Edad Media."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 535,
+    "fields": {
+      "titulo": "Colapesce",
+      "pais": 532,
+      "descripcion": "Niño mitad pez mitad humano que sostiene Sicilia sobre sus hombros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 536,
+    "fields": {
+      "titulo": "Janara",
+      "pais": 532,
+      "descripcion": "Bruja de Benevento que baila bajo el nogal en aquelarres nocturnos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 537,
+    "fields": {
+      "titulo": "Lariosauro",
+      "pais": 532,
+      "descripcion": "Monstruo del lago de Como, primo italiano del monstruo del Lago Ness."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 539,
+    "fields": {
+      "titulo": "Laima",
+      "pais": 538,
+      "descripcion": "Diosa del destino y la suerte, protectora de las parturientas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 540,
+    "fields": {
+      "titulo": "Velns",
+      "pais": 538,
+      "descripcion": "Demonio letón que engaña humanos pero a menudo es vencido por su torpeza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 541,
+    "fields": {
+      "titulo": "Madre de los Bosques",
+      "pais": 538,
+      "descripcion": "Meža Māte, señora de los bosques que protege animales y cazadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 543,
+    "fields": {
+      "titulo": "La Dama Blanca de Vaduz",
+      "pais": 542,
+      "descripcion": "Fantasma de una condesa errante que protege el castillo de Vaduz."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 544,
+    "fields": {
+      "titulo": "Enanos de los Alpes",
+      "pais": 542,
+      "descripcion": "Pequeños mineros que trabajan en las montañas buscando cristales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 545,
+    "fields": {
+      "titulo": "Espíritus de las montañas",
+      "pais": 542,
+      "descripcion": "Guardianes invisibles de los Alpes de Liechtenstein."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 547,
+    "fields": {
+      "titulo": "Laumė",
+      "pais": 546,
+      "descripcion": "Hada del bosque lituana que baña a los niños robados en fuentes mágicas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 548,
+    "fields": {
+      "titulo": "Aitvaras",
+      "pais": 546,
+      "descripcion": "Dragón doméstico que trae riquezas robadas a cambio de comida."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 549,
+    "fields": {
+      "titulo": "Velnias",
+      "pais": 546,
+      "descripcion": "Señor del inframundo báltico que prueba la moral de los humanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 550,
+    "fields": {
+      "titulo": "Eglė, la reina de las serpientes",
+      "pais": 546,
+      "descripcion": "Mujer que se casó con un príncipe serpiente en el mar Báltico."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 552,
+    "fields": {
+      "titulo": "Melusina de Luxemburgo",
+      "pais": 551,
+      "descripcion": "Hada serpiente fundadora del castillo de Luxemburgo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 553,
+    "fields": {
+      "titulo": "El Hombre de la Luna",
+      "pais": 551,
+      "descripcion": "Pastor llevado a la luna por blasfemo, visible en noches claras."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 554,
+    "fields": {
+      "titulo": "Damas Blancas de los castillos",
+      "pais": 551,
+      "descripcion": "Fantasmas de nobles que protegen las fortalezas del país."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 556,
+    "fields": {
+      "titulo": "La Dama Azul",
+      "pais": 555,
+      "descripcion": "Fantasma de una mujer vestida de azul que aparece en La Valeta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 557,
+    "fields": {
+      "titulo": "Gigantes de Ġgantija",
+      "pais": 555,
+      "descripcion": "Gigantes prehistóricos constructores de los templos megalíticos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 558,
+    "fields": {
+      "titulo": "El Caballero Fantasma",
+      "pais": 555,
+      "descripcion": "Templario espectral que protege los fuertes de Malta."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 560,
+    "fields": {
+      "titulo": "Muma Pădurii",
+      "pais": 559,
+      "descripcion": "Bruja del bosque moldava que secuestra niños y devora viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 561,
+    "fields": {
+      "titulo": "Zmeu",
+      "pais": 559,
+      "descripcion": "Dragón de tres cabezas que rapta princesas en la tradición rumana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 562,
+    "fields": {
+      "titulo": "Iele",
+      "pais": 559,
+      "descripcion": "Hadas danzantes que castigan con locura a quien las observa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 564,
+    "fields": {
+      "titulo": "La Dama Blanca del Palacio",
+      "pais": 563,
+      "descripcion": "Fantasma que protege el Palacio del Príncipe de Mónaco."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 565,
+    "fields": {
+      "titulo": "La Sirena de Mónaco",
+      "pais": 563,
+      "descripcion": "Espíritu marino que guía a los barcos al puerto en tormentas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 567,
+    "fields": {
+      "titulo": "Vila",
+      "pais": 566,
+      "descripcion": "Hada de las montañas negras que protege a los héroes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 568,
+    "fields": {
+      "titulo": "Zmaj",
+      "pais": 566,
+      "descripcion": "Dragón eslavo que custodia las aguas del lago Skadar."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 569,
+    "fields": {
+      "titulo": "Drekavac",
+      "pais": 566,
+      "descripcion": "Espíritu de niño no bautizado que aúlla en los valles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 571,
+    "fields": {
+      "titulo": "Trolls",
+      "pais": 570,
+      "descripcion": "Gigantes de piedra que habitan en las montañas y se convierten en roca con el sol."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 572,
+    "fields": {
+      "titulo": "Draugr",
+      "pais": 570,
+      "descripcion": "Zombi vikingo guardián de tesoros de los túmulos funerarios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 573,
+    "fields": {
+      "titulo": "Nøkken",
+      "pais": 570,
+      "descripcion": "Espíritu del agua que toca el violín para atraer a los niños al lago."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 574,
+    "fields": {
+      "titulo": "Huldra",
+      "pais": 570,
+      "descripcion": "Mujer del bosque con cola de vaca que seduce a los pastores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 575,
+    "fields": {
+      "titulo": "Kraken",
+      "pais": 570,
+      "descripcion": "Pulpo gigante de los fiordos noruegos que hunde barcos vikingos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 577,
+    "fields": {
+      "titulo": "El Caballero Negro",
+      "pais": 576,
+      "descripcion": "Jinete fantasma que protege las dunas de La Haya."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 578,
+    "fields": {
+      "titulo": "Witte Wieven",
+      "pais": 576,
+      "descripcion": "Mujeres blancas sabias que habitan en la niebla de los pólderes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 579,
+    "fields": {
+      "titulo": "Kludde",
+      "pais": 576,
+      "descripcion": "Perro negro encadenado que arrastra cadenas por los bosques neerlandeses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 580,
+    "fields": {
+      "titulo": "El Holandés Errante",
+      "pais": 576,
+      "descripcion": "Barco fantasma condenado a navegar los mares por la eternidad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 582,
+    "fields": {
+      "titulo": "Smok Wawelski",
+      "pais": 581,
+      "descripcion": "Dragón de Wawel que aterrorizó Cracovia hasta ser vencido con piel de cordero rellena de azufre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 583,
+    "fields": {
+      "titulo": "Bazyliszek",
+      "pais": 581,
+      "descripcion": "Monstruo nacido de huevo de gallina incubado por serpiente, que mata con la mirada."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 584,
+    "fields": {
+      "titulo": "Południca",
+      "pais": 581,
+      "descripcion": "Fantasma del mediodía que causa insolación a campesinos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 585,
+    "fields": {
+      "titulo": "Rusałka",
+      "pais": 581,
+      "descripcion": "Ninfa de lagos polacos que canta para ahogar a los jóvenes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 586,
+    "fields": {
+      "titulo": "Strzyga",
+      "pais": 581,
+      "descripcion": "Vampiro de doble corazón y dos almas, temido en la Polonia medieval."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 588,
+    "fields": {
+      "titulo": "La Moura Encantada",
+      "pais": 587,
+      "descripcion": "Mora encantada que guarda tesoros bajo castillos y puentes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 589,
+    "fields": {
+      "titulo": "El Gallo de Barcelos",
+      "pais": 587,
+      "descripcion": "Gallo milagrero que cantó para probar la inocencia de un ajusticiado."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 590,
+    "fields": {
+      "titulo": "La Santa Compaña",
+      "pais": 587,
+      "descripcion": "Procesión de almas del más allá que cruza aldeas del norte de Portugal."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 591,
+    "fields": {
+      "titulo": "Adamastor",
+      "pais": 587,
+      "descripcion": "Gigante mitológico del cabo de Buena Esperanza que desafía a navegantes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 593,
+    "fields": {
+      "titulo": "El Rey Arturo",
+      "pais": 592,
+      "descripcion": "Rey legendario de Camelot, portador de Excalibur, líder de los Caballeros de la Mesa Redonda."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 594,
+    "fields": {
+      "titulo": "Nessie",
+      "pais": 592,
+      "descripcion": "Monstruo del lago Ness, criatura prehistórica que habita en las profundidades."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 595,
+    "fields": {
+      "titulo": "Robin Hood",
+      "pais": 592,
+      "descripcion": "Forajido de Sherwood que robaba a los ricos para dar a los pobres."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 596,
+    "fields": {
+      "titulo": "Black Shuck",
+      "pais": 592,
+      "descripcion": "Perro negro fantasmal de ojos rojos que deambula por East Anglia."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 597,
+    "fields": {
+      "titulo": "Green Man",
+      "pais": 592,
+      "descripcion": "Espíritu del bosque con cara de hojas que renace en primavera."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 599,
+    "fields": {
+      "titulo": "Golem de Praga",
+      "pais": 598,
+      "descripcion": "Gigante de barro creado por el rabino Löw para proteger el gueto judío."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 600,
+    "fields": {
+      "titulo": "Vodník",
+      "pais": 598,
+      "descripcion": "Espíritu del agua checo que colecciona almas en cacharros de barro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 601,
+    "fields": {
+      "titulo": "Polednice",
+      "pais": 598,
+      "descripcion": "Fantasma del mediodía que ataca a los niños solos en el campo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 602,
+    "fields": {
+      "titulo": "Rusalka",
+      "pais": 598,
+      "descripcion": "Ninfa de lagos y bosques checos, enamorada de un príncipe humano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 604,
+    "fields": {
+      "titulo": "Drácula",
+      "pais": 603,
+      "descripcion": "Vlad el Empalador, voivoda de Valaquia transformado en vampiro inmortal."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 605,
+    "fields": {
+      "titulo": "Strigoi",
+      "pais": 603,
+      "descripcion": "Vampiros rumanos que regresan de la tumba para chupar sangre de vivos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 606,
+    "fields": {
+      "titulo": "Muma Pădurii",
+      "pais": 603,
+      "descripcion": "Bruja de los bosques de Transilvania que devora niños extraviados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 607,
+    "fields": {
+      "titulo": "Pricolici",
+      "pais": 603,
+      "descripcion": "Hombre lobo rumano que se transforma en luna llena."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 608,
+    "fields": {
+      "titulo": "Iele",
+      "pais": 603,
+      "descripcion": "Hadas danzantes de los claros que enloquecen a quienes las ven."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 610,
+    "fields": {
+      "titulo": "Baba Yagá",
+      "pais": 609,
+      "descripcion": "Bruja del bosque que habita en una cabaña sobre patas de gallina y vuela en un mortero."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 611,
+    "fields": {
+      "titulo": "Koschéi el Inmortal",
+      "pais": 609,
+      "descripcion": "Esqueleto inmortal cuya alma está escondida en una aguja dentro de un huevo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 612,
+    "fields": {
+      "titulo": "Domovói",
+      "pais": 609,
+      "descripcion": "Espíritu del hogar eslavo que cuida la casa y los animales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 613,
+    "fields": {
+      "titulo": "Leshy",
+      "pais": 609,
+      "descripcion": "Señor de los bosques rusos que cambia de tamaño y guía o extravía viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 614,
+    "fields": {
+      "titulo": "Rusalka",
+      "pais": 609,
+      "descripcion": "Ninfa acuática que emerge de ríos rusos para vengar su muerte por ahogamiento."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 616,
+    "fields": {
+      "titulo": "Fantasma del Monte Titano",
+      "pais": 615,
+      "descripcion": "Alma del fundador San Marino que protege la república."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 617,
+    "fields": {
+      "titulo": "Dama Blanca de San Marino",
+      "pais": 615,
+      "descripcion": "Espíritu femenino que vela por las torres medievales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 619,
+    "fields": {
+      "titulo": "Vila",
+      "pais": 618,
+      "descripcion": "Hada serbia de las montañas que cura y protege a los guerreros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 620,
+    "fields": {
+      "titulo": "Vampiro",
+      "pais": 618,
+      "descripcion": "Serbio es el origen del mito vampírico europeo, alma en pena que chupa sangre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 621,
+    "fields": {
+      "titulo": "Drekavac",
+      "pais": 618,
+      "descripcion": "Criatura aullante que anuncia muerte y desgracias."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 622,
+    "fields": {
+      "titulo": "Ala",
+      "pais": 618,
+      "descripcion": "Dragón serbio que devora el sol causando eclipses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 624,
+    "fields": {
+      "titulo": "Tomte",
+      "pais": 623,
+      "descripcion": "Gnomo navideño guardián de las granjas suecas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 625,
+    "fields": {
+      "titulo": "Näcken",
+      "pais": 623,
+      "descripcion": "Espíritu del agua que toca el violín para atraer a los niños ahogados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 626,
+    "fields": {
+      "titulo": "Skogsrå",
+      "pais": 623,
+      "descripcion": "Ninfa del bosque sueco que seduce leñadores con su belleza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 627,
+    "fields": {
+      "titulo": "Trolls",
+      "pais": 623,
+      "descripcion": "Criaturas de piedra que habitan en los bosques escandinavos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 628,
+    "fields": {
+      "titulo": "Myling",
+      "pais": 623,
+      "descripcion": "Fantasma de niño asesinado que exige un entierro digno."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 630,
+    "fields": {
+      "titulo": "Tatzelwurm",
+      "pais": 629,
+      "descripcion": "Lagarto con cabeza de gato que habita en los Alpes suizos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 631,
+    "fields": {
+      "titulo": "Barbegazi",
+      "pais": 629,
+      "descripcion": "Gnomos de los glaciares con pies grandes para andar sobre la nieve."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 632,
+    "fields": {
+      "titulo": "Dama Blanca de Chillon",
+      "pais": 629,
+      "descripcion": "Fantasma que llora en el castillo de Chillon."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 633,
+    "fields": {
+      "titulo": "Dragón del Monte Pilatus",
+      "pais": 629,
+      "descripcion": "Dragón alado que custodia las rocas del monte Pilatus."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 635,
+    "fields": {
+      "titulo": "Baba Yagá",
+      "pais": 634,
+      "descripcion": "Bruja del bosque ucraniana que devora niños pero también da consejos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 636,
+    "fields": {
+      "titulo": "Mavka",
+      "pais": 634,
+      "descripcion": "Ninfa del bosque de largos cabellos verdes, alma de niñas no bautizadas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 637,
+    "fields": {
+      "titulo": "Rusalka",
+      "pais": 634,
+      "descripcion": "Espíritu acuático del Dniéper que canta para ahogar a los hombres."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 638,
+    "fields": {
+      "titulo": "Domovyk",
+      "pais": 634,
+      "descripcion": "Espíritu del hogar ucraniano que protege la casa de malos espíritus."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 639,
+    "fields": {
+      "titulo": "Chugaister",
+      "pais": 634,
+      "descripcion": "Señor del bosque en la mitología hutsul que protege los Cárpatos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 641,
+    "fields": {
+      "titulo": "La Guardia Angélica",
+      "pais": 640,
+      "descripcion": "Ángeles custodios que protegen la Basílica de San Pedro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 642,
+    "fields": {
+      "titulo": "La Scala Santa",
+      "pais": 640,
+      "descripcion": "Escalera sagrada subida por Cristo, con gotas de sudor visibles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 643,
+    "fields": {
+      "titulo": "El Fantasma del Papa Formoso",
+      "pais": 640,
+      "descripcion": "Alma del papa sometido al juicio cadavérico que deambula."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 645,
+    "fields": {
+      "titulo": "Jumbie",
+      "pais": 644,
+      "descripcion": "Espíritu travieso del folclore antiguano que acecha en los caminos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 646,
+    "fields": {
+      "titulo": "La Dama de Betty's Hope",
+      "pais": 644,
+      "descripcion": "Fantasma de la esposa de un plantador que cuida el ingenio azucarero."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 648,
+    "fields": {
+      "titulo": "El Lobizón",
+      "pais": 647,
+      "descripcion": "Séptimo hijo varón que se transforma en lobo las noches de luna llena."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 649,
+    "fields": {
+      "titulo": "La Luz Mala",
+      "pais": 647,
+      "descripcion": "Fósforo espectral de los huesos de muertos que extravía a los viajeros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 650,
+    "fields": {
+      "titulo": "El Familiar",
+      "pais": 647,
+      "descripcion": "Perro negro diabólico que protege los ingenios azucareros a cambio de almas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 651,
+    "fields": {
+      "titulo": "La Salamanca",
+      "pais": 647,
+      "descripcion": "Cueva donde el diablo enseña magia a cambio del alma."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 652,
+    "fields": {
+      "titulo": "El Pombero",
+      "pais": 647,
+      "descripcion": "Duende del monte chaqueño que silba para extraviar a los niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 654,
+    "fields": {
+      "titulo": "Chickcharney",
+      "pais": 653,
+      "descripcion": "Pájaro gigante de una sola pata que trae buena o mala suerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 655,
+    "fields": {
+      "titulo": "Lusca",
+      "pais": 653,
+      "descripcion": "Pulpo gigante de las Bahamas que hunde barcos en el Triángulo de las Bermudas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 656,
+    "fields": {
+      "titulo": "Hags",
+      "pais": 653,
+      "descripcion": "Brujas ancianas que pueden quitar la piel y volar en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 658,
+    "fields": {
+      "titulo": "Heartman",
+      "pais": 657,
+      "descripcion": "Fantasma de un hombre que vende su corazón al diablo y siembra el caos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 659,
+    "fields": {
+      "titulo": "Steel Donkey",
+      "pais": 657,
+      "descripcion": "Burro de acero que emerge de la caña de azúcar al anochecer."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 660,
+    "fields": {
+      "titulo": "Rolling Calf",
+      "pais": 657,
+      "descripcion": "Toro negro de ojos rojos y cadenas que aterroriza caminos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 662,
+    "fields": {
+      "titulo": "X'tabai",
+      "pais": 661,
+      "descripcion": "Espíritu femenino del bosque que seduce hombres para perderlos en la selva."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 663,
+    "fields": {
+      "titulo": "Tata Duende",
+      "pais": 661,
+      "descripcion": "Duende sin pulgares que protege a los animales del bosque."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 664,
+    "fields": {
+      "titulo": "Cadejo",
+      "pais": 661,
+      "descripcion": "Perro espectral que cuida a los borrachos en las calles de Belice."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 666,
+    "fields": {
+      "titulo": "El Tío de la Mina",
+      "pais": 665,
+      "descripcion": "Demonio protector de los mineros del Cerro Rico de Potosí."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 667,
+    "fields": {
+      "titulo": "Kantuta",
+      "pais": 665,
+      "descripcion": "Princesa inca convertida en flor sagrada, símbolo de los valles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 668,
+    "fields": {
+      "titulo": "Jichi",
+      "pais": 665,
+      "descripcion": "Serpiente gigante ancestral del lago Titicaca, dueña del agua."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 669,
+    "fields": {
+      "titulo": "Supay",
+      "pais": 665,
+      "descripcion": "Señor del inframundo andino, dios de la muerte en la tradición quechua."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 671,
+    "fields": {
+      "titulo": "Curupira",
+      "pais": 670,
+      "descripcion": "Duende del bosque con pies al revés que confunde cazadores para proteger animales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 672,
+    "fields": {
+      "titulo": "Boto Cor de Rosa",
+      "pais": 670,
+      "descripcion": "Delfín rosado del Amazonas que se transforma en galán para seducir doncellas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 673,
+    "fields": {
+      "titulo": "Boitatá",
+      "pais": 670,
+      "descripcion": "Serpiente de fuego que protege los campos de incendios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 674,
+    "fields": {
+      "titulo": "Iara",
+      "pais": 670,
+      "descripcion": "Sirena del Amazonas que atrae pescadores con su canto al fondo del río."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 675,
+    "fields": {
+      "titulo": "Saci-Pererê",
+      "pais": 670,
+      "descripcion": "Negro de una sola pierna con gorro rojo que hace travesuras en el campo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 677,
+    "fields": {
+      "titulo": "Wendigo",
+      "pais": 676,
+      "descripcion": "Espíritu caníbal de los bosques helados que posee a los hambrientos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 678,
+    "fields": {
+      "titulo": "Ogopogo",
+      "pais": 676,
+      "descripcion": "Monstruo acuático del lago Okanagan en Columbia Británica."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 679,
+    "fields": {
+      "titulo": "Qalupalik",
+      "pais": 676,
+      "descripcion": "Criatura marina inuit que roba niños que juegan solos en la costa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 680,
+    "fields": {
+      "titulo": "Sasquatch",
+      "pais": 676,
+      "descripcion": "Hombre simio gigante de los bosques del Pacífico canadiense."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 681,
+    "fields": {
+      "titulo": "Nanabozho",
+      "pais": 676,
+      "descripcion": "Gran conejo trickster de la mitología ojibwa, creador de la Tierra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 683,
+    "fields": {
+      "titulo": "El Caleuche",
+      "pais": 682,
+      "descripcion": "Barco fantasma del sur de Chile que navega por los canales de Chiloé."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 684,
+    "fields": {
+      "titulo": "El Trauco",
+      "pais": 682,
+      "descripcion": "Duende deforme que seduce a las jóvenes y lanza maldiciones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 685,
+    "fields": {
+      "titulo": "La Pincoya",
+      "pais": 682,
+      "descripcion": "Sirena sureña que baila para bendecir la pesca en los mares australes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 686,
+    "fields": {
+      "titulo": "El Alicanto",
+      "pais": 682,
+      "descripcion": "Ave nocturna que come metales preciosos y guía a los mineros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 687,
+    "fields": {
+      "titulo": "El Tue-Tué",
+      "pais": 682,
+      "descripcion": "Aguilucho que canta anunciando desgracias en el campo chileno."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 689,
+    "fields": {
+      "titulo": "El Mohán",
+      "pais": 688,
+      "descripcion": "Brujo del río de largos cabellos que seduce mujeres y pesca con niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 690,
+    "fields": {
+      "titulo": "La Madremonte",
+      "pais": 688,
+      "descripcion": "Señora de la selva que protege los bosques y castiga a quienes la dañan."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 691,
+    "fields": {
+      "titulo": "El Sombrerón",
+      "pais": 688,
+      "descripcion": "Duende de gran sombrero que mide las uñas y tranquiliza caballos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 692,
+    "fields": {
+      "titulo": "La Patasola",
+      "pais": 688,
+      "descripcion": "Mujer de una sola pierna que seduce cazadores en la selva."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 693,
+    "fields": {
+      "titulo": "El Hombre Caimán",
+      "pais": 688,
+      "descripcion": "Hombre convertido en caimán por espiar mujeres bañándose en el río Magdalena."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 695,
+    "fields": {
+      "titulo": "La Cegua",
+      "pais": 694,
+      "descripcion": "Mujer de rostro de caballo que seduce hombres infieles en caminos solitarios."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 696,
+    "fields": {
+      "titulo": "La Tulevieja",
+      "pais": 694,
+      "descripcion": "Fantasma de mujer con sombrero roto que pide limosna por los pueblos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 697,
+    "fields": {
+      "titulo": "El Cadejos",
+      "pais": 694,
+      "descripcion": "Perro espectral protector de los borrachos y los trasnochadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 698,
+    "fields": {
+      "titulo": "La Llorona",
+      "pais": 694,
+      "descripcion": "Mujer que perdió a sus hijos y vaga llorando por ríos y quebradas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 700,
+    "fields": {
+      "titulo": "La Luz de Yara",
+      "pais": 699,
+      "descripcion": "Manigua encendida por el grito de independencia de Carlos Manuel de Céspedes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 701,
+    "fields": {
+      "titulo": "Madre de Aguas",
+      "pais": 699,
+      "descripcion": "Sirena cubana que protege los ríos y la fertilidad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 702,
+    "fields": {
+      "titulo": "Güije",
+      "pais": 699,
+      "descripcion": "Duende negro de los ríos cubanos que hace travesuras a los bañistas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 704,
+    "fields": {
+      "titulo": "Soucouyant",
+      "pais": 703,
+      "descripcion": "Bruja que se convierte en bola de fuego y chupa sangre en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 705,
+    "fields": {
+      "titulo": "Jumbie",
+      "pais": 703,
+      "descripcion": "Espíritu ancestral caribeño que protege o castiga a los vivos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 706,
+    "fields": {
+      "titulo": "Diablesse",
+      "pais": 703,
+      "descripcion": "Mujer hermosa con pezuña de vaca que seduce hombres para perderlos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 708,
+    "fields": {
+      "titulo": "Cantuña",
+      "pais": 707,
+      "descripcion": "Indígena que vendió su alma al diablo para construir la iglesia de San Francisco."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 709,
+    "fields": {
+      "titulo": "Guagua Auca",
+      "pais": 707,
+      "descripcion": "Niño fantasma que llora por las calles de Quito anunciando desgracias."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 710,
+    "fields": {
+      "titulo": "Aya Huma",
+      "pais": 707,
+      "descripcion": "Ser de dos caras de la selva amazónica, protector de los animales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 711,
+    "fields": {
+      "titulo": "El Riviel",
+      "pais": 707,
+      "descripcion": "Barquero fantasma que cruza las almas por los ríos de la selva."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 713,
+    "fields": {
+      "titulo": "Siguanaba",
+      "pais": 712,
+      "descripcion": "Mujer hermosa de rostro de caballo que seduce infieles en los lavaderos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 714,
+    "fields": {
+      "titulo": "Cipitío",
+      "pais": 712,
+      "descripcion": "Niño travieso de barriga grande que come ceniza y hace bromas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 715,
+    "fields": {
+      "titulo": "Cadejo",
+      "pais": 712,
+      "descripcion": "Perro espectral de ojos rojos que cuida a los borrachos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 716,
+    "fields": {
+      "titulo": "La Carreta Chillona",
+      "pais": 712,
+      "descripcion": "Carreta fantasmal cargada de huesos que anuncia muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 718,
+    "fields": {
+      "titulo": "Bigfoot",
+      "pais": 717,
+      "descripcion": "Criatura simiesca gigante de los bosques del Pacífico noroeste."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 719,
+    "fields": {
+      "titulo": "Mothman",
+      "pais": 717,
+      "descripcion": "Hombre polilla alado que apareció en Point Pleasant presagiando desastre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 720,
+    "fields": {
+      "titulo": "Jersey Devil",
+      "pais": 717,
+      "descripcion": "Criatura alada de Nueva Jersey, maldición de la Leeds."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 721,
+    "fields": {
+      "titulo": "Skinwalker",
+      "pais": 717,
+      "descripcion": "Brujo cambiaformas de la tradición navajo que posee poderes oscuros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 722,
+    "fields": {
+      "titulo": "Paul Bunyan",
+      "pais": 717,
+      "descripcion": "Gigante leñador del norte de EE.UU., creador de los Grandes Lagos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 724,
+    "fields": {
+      "titulo": "La Diablesse",
+      "pais": 723,
+      "descripcion": "Mujer bella de una pierna de cabra que seduce hombres en Granada."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 725,
+    "fields": {
+      "titulo": "Soucouyant",
+      "pais": 723,
+      "descripcion": "Anciana que muda su piel y vuela en forma de bola de fuego."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 726,
+    "fields": {
+      "titulo": "Jumbie",
+      "pais": 723,
+      "descripcion": "Espíritu de ancestros africanos que protege las plantaciones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 728,
+    "fields": {
+      "titulo": "El Sombrerón",
+      "pais": 727,
+      "descripcion": "Duende de gran sombrero que enreda caballos y trenza crines."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 729,
+    "fields": {
+      "titulo": "La Siguanaba",
+      "pais": 727,
+      "descripcion": "Mujer fantasma que seduce a los hombres para robarles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 730,
+    "fields": {
+      "titulo": "El Cadejo",
+      "pais": 727,
+      "descripcion": "Perro espectral que protege caminantes nocturnos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 731,
+    "fields": {
+      "titulo": "La Tatuana",
+      "pais": 727,
+      "descripcion": "Alma de una mujer vendida al diablo que vaga por las calles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 732,
+    "fields": {
+      "titulo": "El Duende",
+      "pais": 727,
+      "descripcion": "Pequeño ser del bosque que juega con niños y puede robarlos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 734,
+    "fields": {
+      "titulo": "Massacooramaan",
+      "pais": 733,
+      "descripcion": "Serpiente gigante del río Berbice que devora pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 735,
+    "fields": {
+      "titulo": "Old Higue",
+      "pais": 733,
+      "descripcion": "Bruja vampírica que chupa sangre de bebés en la noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 736,
+    "fields": {
+      "titulo": "Kanaima",
+      "pais": 733,
+      "descripcion": "Espíritu vengativo de la selva que ataca a los enemigos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 737,
+    "fields": {
+      "titulo": "Water Mama",
+      "pais": 733,
+      "descripcion": "Sirena del río Esequibo que seduce a los mineros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 739,
+    "fields": {
+      "titulo": "Loup-Garou",
+      "pais": 738,
+      "descripcion": "Hombre lobo haitiano que vuela en la noche para devorar niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 740,
+    "fields": {
+      "titulo": "Papa Bois",
+      "pais": 738,
+      "descripcion": "Padre del bosque, protector de los animales y la naturaleza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 741,
+    "fields": {
+      "titulo": "Zombis del vudú",
+      "pais": 738,
+      "descripcion": "Muertos revividos por hechiceros bokor mediante polvos zombi."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 742,
+    "fields": {
+      "titulo": "La Sirène",
+      "pais": 738,
+      "descripcion": "Sirena del vudú haitiano, dueña del mar y mensajera de los loas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 744,
+    "fields": {
+      "titulo": "La Sucia",
+      "pais": 743,
+      "descripcion": "Mujer hermosa de larga cabellera que lava ropa en los ríos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 745,
+    "fields": {
+      "titulo": "Cadejo",
+      "pais": 743,
+      "descripcion": "Perro espectral que acompaña a caminantes nocturnos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 746,
+    "fields": {
+      "titulo": "Duende",
+      "pais": 743,
+      "descripcion": "Pequeño ser verde del bosque que juega bromas a los niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 747,
+    "fields": {
+      "titulo": "La Llorona",
+      "pais": 743,
+      "descripcion": "Fantasma de madre que perdió a sus hijos y llora en los ríos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 749,
+    "fields": {
+      "titulo": "Rolling Calf",
+      "pais": 748,
+      "descripcion": "Toro fantasma de cadenas que aterroriza caminos rurales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 750,
+    "fields": {
+      "titulo": "River Mumma",
+      "pais": 748,
+      "descripcion": "Madre del río que habita en pozas profundas y bendice la pesca."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 751,
+    "fields": {
+      "titulo": "Duppy",
+      "pais": 748,
+      "descripcion": "Fantasma del folclore jamaiquino que debe ser conjurado con sal."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 752,
+    "fields": {
+      "titulo": "Three-Finger Jack",
+      "pais": 748,
+      "descripcion": "Esclavo cimarrón legendario, héroe y fantasma vengativo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 754,
+    "fields": {
+      "titulo": "La Llorona",
+      "pais": 753,
+      "descripcion": "Mujer vestida de blanco que llora por sus hijos en los canales de Xochimilco."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 755,
+    "fields": {
+      "titulo": "El Nahual",
+      "pais": 753,
+      "descripcion": "Brujo que se transforma en animal, usualmente jaguar o perro."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 756,
+    "fields": {
+      "titulo": "El Chupacabras",
+      "pais": 753,
+      "descripcion": "Criatura que ataca ganado chupando su sangre en zonas rurales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 757,
+    "fields": {
+      "titulo": "Los Aluxes",
+      "pais": 753,
+      "descripcion": "Pequeños duendes mayas protectores de la selva y los cenotes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 758,
+    "fields": {
+      "titulo": "La Pascualita",
+      "pais": 753,
+      "descripcion": "Maniquí de tienda de novias que muchos creen es el cadáver de una mujer."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 760,
+    "fields": {
+      "titulo": "La Mocuana",
+      "pais": 759,
+      "descripcion": "Fantasma de mujer que seduce hombres en los caminos de Masaya."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 761,
+    "fields": {
+      "titulo": "Cadejo",
+      "pais": 759,
+      "descripcion": "Perro negro de ojos rojos que protege a borrachos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 762,
+    "fields": {
+      "titulo": "La Cegua",
+      "pais": 759,
+      "descripcion": "Mujer de cara de caballo que castiga a los mujeriegos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 763,
+    "fields": {
+      "titulo": "El Padre sin Cabeza",
+      "pais": 759,
+      "descripcion": "Fantasma de sacerdote decapitado que merodea iglesias."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 765,
+    "fields": {
+      "titulo": "La Tulivieja",
+      "pais": 764,
+      "descripcion": "Mujer de rostro deforme que cuida los ríos panameños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 766,
+    "fields": {
+      "titulo": "La Tepesa",
+      "pais": 764,
+      "descripcion": "Espíritu femenino que protege los bosques."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 767,
+    "fields": {
+      "titulo": "El Chivato",
+      "pais": 764,
+      "descripcion": "Cabrito que anuncia muerte con su aparición."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 768,
+    "fields": {
+      "titulo": "La India Dormida",
+      "pais": 764,
+      "descripcion": "Princesa convertida en montaña, leyenda de amor trágico."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 770,
+    "fields": {
+      "titulo": "Pombero",
+      "pais": 769,
+      "descripcion": "Duende del bosque que silba para llamar a los incautos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 771,
+    "fields": {
+      "titulo": "Luisón",
+      "pais": 769,
+      "descripcion": "Hombre lobo guaraní, hijo séptimo varón maldito."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 772,
+    "fields": {
+      "titulo": "Jasy Jateré",
+      "pais": 769,
+      "descripcion": "Duende rubio de los yerbatales que secuestra niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 773,
+    "fields": {
+      "titulo": "Ao Ao",
+      "pais": 769,
+      "descripcion": "Bestia gigante que devora humanos en los montes paraguayos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 774,
+    "fields": {
+      "titulo": "Kurupí",
+      "pais": 769,
+      "descripcion": "Duende de rodillas invertidas que persigue mujeres."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 776,
+    "fields": {
+      "titulo": "Pishtaco",
+      "pais": 775,
+      "descripcion": "Degollador misterioso que extrae grasa humana en los Andes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 777,
+    "fields": {
+      "titulo": "Yacumama",
+      "pais": 775,
+      "descripcion": "Serpiente gigante del Amazonas que succiona barcas enteras."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 778,
+    "fields": {
+      "titulo": "Tunche",
+      "pais": 775,
+      "descripcion": "Espíritu de la selva que silba anunciando muerte."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 779,
+    "fields": {
+      "titulo": "Jarjacha",
+      "pais": 775,
+      "descripcion": "Criatura de dos cabezas nacida de relaciones incestuosas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 780,
+    "fields": {
+      "titulo": "Muqui",
+      "pais": 775,
+      "descripcion": "Duende minero de los Andes que protege los túneles y tesoros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 782,
+    "fields": {
+      "titulo": "La Ciguapa",
+      "pais": 781,
+      "descripcion": "Mujer de larga cabellera y pies al revés que seduce cazadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 783,
+    "fields": {
+      "titulo": "Galipote",
+      "pais": 781,
+      "descripcion": "Hombre lobo dominicano que deambula por los cañaverales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 784,
+    "fields": {
+      "titulo": "Bacá",
+      "pais": 781,
+      "descripcion": "Duende diabólico que trae prosperidad a cambio del alma."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 785,
+    "fields": {
+      "titulo": "La Jupía",
+      "pais": 781,
+      "descripcion": "Fantasma de mujer indígena que vaga por los ríos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 787,
+    "fields": {
+      "titulo": "Jumbie",
+      "pais": 786,
+      "descripcion": "Alma en pena de las plantaciones de azúcar del Caribe."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 788,
+    "fields": {
+      "titulo": "Soucouyant",
+      "pais": 786,
+      "descripcion": "Bruja caribeña que muda de piel y vuela de noche."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 789,
+    "fields": {
+      "titulo": "Monkey Man",
+      "pais": 786,
+      "descripcion": "Hombre mono que habita en los bosques de la isla."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 791,
+    "fields": {
+      "titulo": "La Diablesse",
+      "pais": 790,
+      "descripcion": "Hermosa mujer de pezuña partida que seduce en los caminos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 792,
+    "fields": {
+      "titulo": "Jumbie",
+      "pais": 790,
+      "descripcion": "Espíritu de ancestros africanos que protege las aldeas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 793,
+    "fields": {
+      "titulo": "Soucouyant",
+      "pais": 790,
+      "descripcion": "Bruja bola de fuego que chupa sangre de animales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 795,
+    "fields": {
+      "titulo": "La Diablesse",
+      "pais": 794,
+      "descripcion": "Mujer fatal del folclore santalucense, protectora de los bosques."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 796,
+    "fields": {
+      "titulo": "Jumbie",
+      "pais": 794,
+      "descripcion": "Espíritu de la cultura taína y africana de la isla."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 797,
+    "fields": {
+      "titulo": "Papa Bois",
+      "pais": 794,
+      "descripcion": "Padre del bosque que protege la naturaleza de cazadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 799,
+    "fields": {
+      "titulo": "Bakru",
+      "pais": 798,
+      "descripcion": "Duende de madera creado por hechicería que trae riqueza."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 800,
+    "fields": {
+      "titulo": "Watramama",
+      "pais": 798,
+      "descripcion": "Madre del agua, sirena del folclore surinamés."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 801,
+    "fields": {
+      "titulo": "Ampuku",
+      "pais": 798,
+      "descripcion": "Espíritu del bosque del pueblo maroon."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 803,
+    "fields": {
+      "titulo": "Douen",
+      "pais": 802,
+      "descripcion": "Niño fantasma con pies al revés que llama perdidos en el bosque."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 804,
+    "fields": {
+      "titulo": "La Diablesse",
+      "pais": 802,
+      "descripcion": "Bella mujer de una pierna de palo que seduce hombres."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 805,
+    "fields": {
+      "titulo": "Papa Bois",
+      "pais": 802,
+      "descripcion": "Anciano del bosque con cuernos que protege los árboles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 806,
+    "fields": {
+      "titulo": "Soucouyant",
+      "pais": 802,
+      "descripcion": "Bruja que se convierte en bola de fuego para chupar sangre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 807,
+    "fields": {
+      "titulo": "Lagahoo",
+      "pais": 802,
+      "descripcion": "Hombre lobo trinitense con cabeza de perro y cuerpo humano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 809,
+    "fields": {
+      "titulo": "Lobizón",
+      "pais": 808,
+      "descripcion": "Séptimo hijo varón que se transforma en lobo en luna llena."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 810,
+    "fields": {
+      "titulo": "Luz Mala",
+      "pais": 808,
+      "descripcion": "Bola de fuego que aparece en los campos santiguando caminos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 811,
+    "fields": {
+      "titulo": "Iemanjá",
+      "pais": 808,
+      "descripcion": "Diosa del mar afro-uruguaya, protectora de pescadores."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 812,
+    "fields": {
+      "titulo": "Churrinche",
+      "pais": 808,
+      "descripcion": "Ave de fuego que anuncia muerte según la leyenda guaraní."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 814,
+    "fields": {
+      "titulo": "María Lionza",
+      "pais": 813,
+      "descripcion": "Diosa de la naturaleza y el amor, protectrice de la flora y fauna."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 815,
+    "fields": {
+      "titulo": "La Sayona",
+      "pais": 813,
+      "descripcion": "Fantasma de mujer que viste de blanco y persigue infieles."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 816,
+    "fields": {
+      "titulo": "El Silbón",
+      "pais": 813,
+      "descripcion": "Silbador fantasmal que anuncia muerte en los llanos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 817,
+    "fields": {
+      "titulo": "El Hachador Perdido",
+      "pais": 813,
+      "descripcion": "Leñador fantasma que deambula por los bosques talando árboles eternamente."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 818,
+    "fields": {
+      "titulo": "La Llorona",
+      "pais": 813,
+      "descripcion": "Madre que llora eternamente por sus hijos en ríos y quebradas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 820,
+    "fields": {
+      "titulo": "Serpiente Arcoíris",
+      "pais": 819,
+      "descripcion": "Criadora ancestral que formó los ríos y montañas de Australia."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 821,
+    "fields": {
+      "titulo": "Bunyip",
+      "pais": 819,
+      "descripcion": "Monstruo acuático de los pantanos australianos que devora incautos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 822,
+    "fields": {
+      "titulo": "Yowie",
+      "pais": 819,
+      "descripcion": "Versión australiana del Bigfoot, simio gigante del interior."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 823,
+    "fields": {
+      "titulo": "Mimi",
+      "pais": 819,
+      "descripcion": "Espíritus delgados de la cultura aborigen que enseñaron el arte rupestre."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 824,
+    "fields": {
+      "titulo": "Tiddalik",
+      "pais": 819,
+      "descripcion": "Rana gigante que bebió toda el agua del mundo en la mitología aborigen."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 826,
+    "fields": {
+      "titulo": "Dakuwaqa",
+      "pais": 825,
+      "descripcion": "Dios tiburón protector de los pescadores fiyianos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 827,
+    "fields": {
+      "titulo": "Degei",
+      "pais": 825,
+      "descripcion": "Serpiente divina creadora de las islas Fiyi."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 828,
+    "fields": {
+      "titulo": "Veli",
+      "pais": 825,
+      "descripcion": "Espíritus de la tierra que protegen los bosques sagrados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 830,
+    "fields": {
+      "titulo": "Letao",
+      "pais": 829,
+      "descripcion": "Héroe cultural y semidiós de las Islas Marshall, maestro navegante."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 831,
+    "fields": {
+      "titulo": "Lijebake",
+      "pais": 829,
+      "descripcion": "Monstruo marino que habita en los arrecifes de coral."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 832,
+    "fields": {
+      "titulo": "Enekoion",
+      "pais": 829,
+      "descripcion": "Espíritus guardianes de los atolones marshaleses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 834,
+    "fields": {
+      "titulo": "Adaro",
+      "pais": 833,
+      "descripcion": "Espíritu marino mitad humano que ataca canoas en las islas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 835,
+    "fields": {
+      "titulo": "Kakamora",
+      "pais": 833,
+      "descripcion": "Pequeños duendes guerreros de los bosques salomonenses."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 836,
+    "fields": {
+      "titulo": "Ngore",
+      "pais": 833,
+      "descripcion": "Espíritu del trueno que controla las tormentas tropicales."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 838,
+    "fields": {
+      "titulo": "Nareau",
+      "pais": 837,
+      "descripcion": "Dios creador que tejió el mundo en la mitología i-kiribati."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 839,
+    "fields": {
+      "titulo": "Nei Tituaabine",
+      "pais": 837,
+      "descripcion": "Mujer árbol que se convirtió en la primera palma de coco."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 840,
+    "fields": {
+      "titulo": "Kaintikuaba",
+      "pais": 837,
+      "descripcion": "Árbol de la vida que conecta el cielo con la tierra."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 842,
+    "fields": {
+      "titulo": "Olifat",
+      "pais": 841,
+      "descripcion": "Dios trickster de Micronesia, semidiós embaucador."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 843,
+    "fields": {
+      "titulo": "Anulap",
+      "pais": 841,
+      "descripcion": "Dios de la sabiduría de las islas Yap."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 844,
+    "fields": {
+      "titulo": "Isokelekel",
+      "pais": 841,
+      "descripcion": "Héroe legendario que fundó la dinastía de Pohnpei."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 846,
+    "fields": {
+      "titulo": "Areop-Enap",
+      "pais": 845,
+      "descripcion": "Araña gigante que creó el cielo, la tierra y el mar."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 847,
+    "fields": {
+      "titulo": "Eijebong",
+      "pais": 845,
+      "descripcion": "Espíritu femenino que habita en la isla fantasma de Buitani."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 849,
+    "fields": {
+      "titulo": "Māui",
+      "pais": 848,
+      "descripcion": "Semidiós polinesio que pescó la Isla Norte con su anzuelo mágico."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 850,
+    "fields": {
+      "titulo": "Taniwha",
+      "pais": 848,
+      "descripcion": "Criatura acuática guardiana de los ríos y las costas maoríes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 851,
+    "fields": {
+      "titulo": "Patupaiarehe",
+      "pais": 848,
+      "descripcion": "Hadas de la piel clara que habitan en los bosques de Nueva Zelanda."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 852,
+    "fields": {
+      "titulo": "Ponaturi",
+      "pais": 848,
+      "descripcion": "Seres del mar que viven bajo las olas y temen la luz del sol."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 854,
+    "fields": {
+      "titulo": "Chuab",
+      "pais": 853,
+      "descripcion": "Mujer gigante creadora del paisaje de Palaos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 855,
+    "fields": {
+      "titulo": "Milad",
+      "pais": 853,
+      "descripcion": "Espíritu femenino del sol que protege a los navegantes."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 856,
+    "fields": {
+      "titulo": "Delal a Kar",
+      "pais": 853,
+      "descripcion": "Serpiente marina de las leyendas de Palaos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 858,
+    "fields": {
+      "titulo": "Adaro",
+      "pais": 857,
+      "descripcion": "Tiburón humano de las islas Salomón y Papúa."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 859,
+    "fields": {
+      "titulo": "Dogai",
+      "pais": 857,
+      "descripcion": "Demonios femeninos del bosque que devoran niños."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 860,
+    "fields": {
+      "titulo": "Masalai",
+      "pais": 857,
+      "descripcion": "Espíritus de la naturaleza que protegen lugares sagrados."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 862,
+    "fields": {
+      "titulo": "Nafanua",
+      "pais": 861,
+      "descripcion": "Diosa guerrera de Samoa que trajo la paz al archipiélago."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 863,
+    "fields": {
+      "titulo": "Sina y la anguila",
+      "pais": 861,
+      "descripcion": "Leyenda de cómo la anguila se convirtió en el primer cocotero."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 864,
+    "fields": {
+      "titulo": "Tiʻitiʻi",
+      "pais": 861,
+      "descripcion": "Semidiós samoano que robó el fuego para la humanidad."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 866,
+    "fields": {
+      "titulo": "Maui",
+      "pais": 865,
+      "descripcion": "Semidiós polinesio que pescó las islas Tonga."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 867,
+    "fields": {
+      "titulo": "Hikuleʻo",
+      "pais": 865,
+      "descripcion": "Diosa guardiana del camino a Pulotu, el inframundo tongano."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 868,
+    "fields": {
+      "titulo": "Pulotu",
+      "pais": 865,
+      "descripcion": "Reino de los muertos, paraíso submarino de la mitología tongana."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 870,
+    "fields": {
+      "titulo": "Te Pusi",
+      "pais": 869,
+      "descripcion": "Pulpo gigante que creó las islas de Tuvalu."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 871,
+    "fields": {
+      "titulo": "Pulotu",
+      "pais": 869,
+      "descripcion": "Mundo espiritual donde van las almas de los ancestros."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 872,
+    "fields": {
+      "titulo": "Fantasmas del arrecife",
+      "pais": 869,
+      "descripcion": "Espíritus marinos que protegen los atolones."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 874,
+    "fields": {
+      "titulo": "Qat",
+      "pais": 873,
+      "descripcion": "Héroe cultural y dios creador de las islas Vanuatu."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 875,
+    "fields": {
+      "titulo": "Nagasau",
+      "pais": 873,
+      "descripcion": "Serpiente mítica que formó los valles volcánicos."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 876,
+    "fields": {
+      "titulo": "Tamate",
+      "pais": 873,
+      "descripcion": "Espíritus ancestrales que protegen las aldeas."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 878,
+    "fields": {
+      "titulo": "Kulshedra",
+      "pais": 877,
+      "descripcion": "Dragón de múltiples cabezas que escupe fuego en las montañas de Kosovo."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 879,
+    "fields": {
+      "titulo": "Ora",
+      "pais": 877,
+      "descripcion": "Espíritu femenino del destino que protege a los niños al nacer."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 880,
+    "fields": {
+      "titulo": "Zana",
+      "pais": 877,
+      "descripcion": "Hada de las montañas que protege a los pastores albanokosovares."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 882,
+    "fields": {
+      "titulo": "Jinn",
+      "pais": 881,
+      "descripcion": "Espíritus de fuego que habitan en los olivares y pozos de Palestina."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 883,
+    "fields": {
+      "titulo": "Ghoul",
+      "pais": 881,
+      "descripcion": "Criatura carroñera de los cementerios de Jerusalén."
+    }
+  },
+  {
+    "model": "mitos.mitoleyenda",
+    "pk": 884,
+    "fields": {
+      "titulo": "La Hiena de Palestina",
+      "pais": 881,
+      "descripcion": "Bestia cambiaformas que aterroriza las aldeas y devora ganado."
+    }
+  }
+]

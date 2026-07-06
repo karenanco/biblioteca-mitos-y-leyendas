@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Inicio - Biblioteca de Mitos y Leyendas del Mundo{% endblock %}
+
+{% block content %}
+<div class="text-center py-12">
+    <h1 class="text-4xl font-bold text-amber-900 mb-4">
+        Bienvenido a la Biblioteca de Mitos y Leyendas
+    </h1>
+    <p class="text-lg text-stone-600 max-w-2xl mx-auto">
+        Explora los mitos, leyendas y tradiciones de <strong>{{ continents|length }} continentes</strong>
+        organizados por todo el mundo. Descubre las historias que han dado forma
+        a las culturas del mundo.
+    </p>
+    <a href="{% url 'biblioteca_home' %}"
+       class="mt-8 inline-block bg-amber-700 hover:bg-amber-600 text-white font-semibold py-3 px-8 rounded-lg transition-colors shadow-md hover:shadow-lg">
+        📖 Explorar Biblioteca
+    </a>
+</div>
+
+<!-- Continent Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 mt-8">
+    {% for continent in continents %}
+    <a href="{% url 'biblioteca_home' %}#{{ continent.get_nombre_display|slugify }}"
+       class="bg-white rounded-xl shadow-md hover:shadow-xl transition-all hover:-translate-y-1 p-6 text-center border border-stone-200 group block">
+        <div class="text-5xl mb-3 group-hover:scale-110 transition-transform">
+          {% if continent.nombre == 'AF' %}🌍{% elif continent.nombre == 'AS' %}🌏{% elif continent.nombre == 'EU' %}🌍{% elif continent.nombre == 'AM' %}🌎{% elif continent.nombre == 'OC' %}🌏{% else %}🗺️{% endif %}
+        </div>
+        <h2 class="text-xl font-semibold text-amber-800">{{ continent.get_nombre_display }}</h2>
+        <p class="text-stone-500 text-sm mt-1">{{ continent.pais_count }} países</p>
+    </a>
+    {% empty %}
+    <div class="col-span-full text-center py-12 text-stone-400">
+        <p class="text-xl">🌍</p>
+        <p class="mt-2">Explora nuestros continentes próximamente...</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

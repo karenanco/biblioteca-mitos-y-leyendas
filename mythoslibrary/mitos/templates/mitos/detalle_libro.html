@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+{% load mitos_extras %}
+
+{% block title %}{{ pais.nombre }} - Mitos y Leyendas{% endblock %}
+
+{% block content %}
+<!-- ===================== BREADCRUMB ===================== -->
+<nav class="text-sm text-stone-500 mb-6" aria-label="Ruta de navegación">
+  <ol class="flex items-center gap-2 flex-wrap">
+    <li>
+      <a href="{% url 'home' %}" class="hover:text-amber-700 transition-colors">Inicio</a>
+    </li>
+    <li class="text-stone-300">/</li>
+    <li>
+      <a href="{% url 'biblioteca_home' %}" class="hover:text-amber-700 transition-colors">Biblioteca</a>
+    </li>
+    <li class="text-stone-300">/</li>
+    <li class="text-amber-800 font-medium truncate max-w-[200px]" aria-current="page">
+      {{ pais.nombre }}
+    </li>
+  </ol>
+</nav>
+
+<!-- ===================== COUNTRY HEADER ===================== -->
+<section class="relative mb-10">
+  <!-- Decorative background -->
+  <div class="absolute inset-0 bg-gradient-to-br from-amber-50 via-stone-50 to-amber-100/50 rounded-3xl -z-10"></div>
+  <div class="absolute -top-6 -right-6 w-32 h-32 bg-amber-200/30 rounded-full blur-2xl -z-10"></div>
+  <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-yellow-200/20 rounded-full blur-2xl -z-10"></div>
+
+  <div class="flex flex-col md:flex-row items-center gap-6 md:gap-8 px-6 py-8 md:py-10">
+    <!-- Flag -->
+    <div class="flex-shrink-0">
+      {% if pais.codigo_iso %}
+      <img src="{{ pais.codigo_iso|flag_url_large }}"
+           alt="Bandera de {{ pais.nombre }}"
+           class="w-28 h-20 md:w-36 md:h-24 object-contain drop-shadow-lg rounded-md ring-2 ring-amber-200/50"
+           width="144"
+           height="96">
+      {% else %}
+      <div class="w-28 h-20 md:w-36 md:h-24 bg-stone-200 rounded-md flex items-center justify-center text-4xl text-stone-400 ring-2 ring-amber-200/50">
+        📖
+      </div>
+      {% endif %}
+    </div>
+
+    <!-- Title -->
+    <div class="text-center md:text-left flex-1">
+      <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-amber-900 tracking-tight">
+        {{ pais.nombre }}
+      </h1>
+      <p class="text-stone-500 mt-2 flex items-center justify-center md:justify-start gap-2">
+        <span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span>
+        {{ pais.continente.get_nombre_display }}
+        <span class="inline-block w-2 h-2 rounded-full bg-amber-500"></span>
+        {{ mitos|length }} mito{{ mitos|length|pluralize:'s' }}
+      </p>
+    </div>
+
+    <!-- Back to library button -->
+    <a href="{% url 'biblioteca_home' %}"
+       class="flex-shrink-0 inline-flex items-center gap-2 px-5 py-2.5 bg-amber-700 hover:bg-amber-600 text-white rounded-lg transition-colors shadow-md hover:shadow-lg text-sm font-medium">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+      </svg>
+      Volver a la Biblioteca
+    </a>
+  </div>
+</section>
+
+<!-- ===================== OPEN BOOK CONTENT ===================== -->
+<section class="relative">
+  <!-- Book pages background -->
+  <div class="absolute inset-0 bg-gradient-to-b from-amber-50/80 via-white to-amber-50/60 rounded-3xl -z-10 shadow-inner"></div>
+  <div class="absolute inset-x-0 top-0 h-2 bg-gradient-to-r from-amber-700 via-amber-500 to-amber-700 rounded-t-3xl -z-10"></div>
+
+  <!-- Page corner decoration -->
+  <div class="absolute -bottom-2 -right-2 w-16 h-16 bg-gradient-to-br from-amber-100 to-amber-200 rounded-br-3xl -z-10 shadow-lg"></div>
+  <div class="absolute -bottom-2 -left-2 w-16 h-16 bg-gradient-to-bl from-amber-100 to-amber-200 rounded-bl-3xl -z-10 shadow-lg"></div>
+
+  <div class="px-6 md:px-10 py-8 md:py-12">
+    {% if mitos %}
+    <!-- Myth count header -->
+    <div class="text-center mb-10">
+      <div class="inline-flex items-center gap-2 bg-amber-100/80 text-amber-800 rounded-full px-5 py-2 text-sm font-medium">
+        <span>📜</span>
+        <span>{{ mitos|length }} relato{{ mitos|length|pluralize:'s' }} de {{ pais.nombre }}</span>
+      </div>
+    </div>
+
+    <!-- Myths list — two-column book layout on desktop -->
+    <div class="space-y-8 md:space-y-10">
+      {% for mito in mitos %}
+      <article class="{% cycle '' 'md:translate-y-4' %}">
+        <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-6 md:p-8 shadow-md border border-amber-100/60
+                    transition-all duration-300 hover:shadow-xl hover:border-amber-200/80 group">
+
+          <!-- Decorative drop cap & title -->
+          <div class="flex items-start gap-4">
+            <span class="hidden md:block text-5xl font-bold text-amber-300/40 leading-none mt-1 select-none font-serif"
+                  aria-hidden="true">
+              {{ mito.titulo|first }}
+            </span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl lg:text-3xl font-bold text-amber-900 leading-tight mb-3 font-serif">
+                {{ mito.titulo }}
+              </h2>
+
+              <!-- Decorative divider -->
+              <div class="flex items-center gap-2 mb-4">
+                <div class="h-px flex-1 bg-gradient-to-r from-amber-200/80 via-amber-300/30 to-transparent"></div>
+                <span class="text-amber-300/60 text-xs">❧</span>
+                <div class="h-px flex-1 bg-gradient-to-l from-amber-200/80 via-amber-300/30 to-transparent"></div>
+              </div>
+
+              <!-- Description -->
+              <div class="text-stone-700 leading-relaxed md:text-lg prose prose-stone prose-amber max-w-none">
+                {{ mito.descripcion|linebreaks }}
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom flourish -->
+          <div class="mt-6 pt-3 border-t border-amber-100/50 flex items-center gap-2 text-xs text-stone-400">
+            <span class="w-1 h-1 rounded-full bg-amber-300"></span>
+            <span>Mito {{ forloop.counter }} de {{ mitos|length }}</span>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+
+    {% else %}
+    <!-- Empty state — no myths for this country -->
+    <div class="text-center py-16">
+      <div class="text-6xl mb-4">📭</div>
+      <h2 class="text-2xl font-bold text-stone-500 mb-2">Sin relatos registrados</h2>
+      <p class="text-stone-400 max-w-md mx-auto">
+        Aún no hay mitos o leyendas registrados para {{ pais.nombre }}.
+        Vuelve pronto para descubrir sus historias.
+      </p>
+    </div>
+    {% endif %}
+
+    <!-- Bottom back navigation -->
+    <div class="mt-12 pt-6 border-t border-amber-200/50 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="{% url 'biblioteca_home' %}"
+         class="inline-flex items-center gap-2 text-amber-700 hover:text-amber-600 font-medium transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+        ← Volver a la Biblioteca
+      </a>
+      <p class="text-xs text-stone-400">
+        {{ pais.nombre }} · {{ pais.continente.get_nombre_display }}
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}

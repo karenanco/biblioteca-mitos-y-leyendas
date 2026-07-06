@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Biblioteca de Mitos y Leyendas del Mundo{% endblock %}</title>
+    {% load static %}
+    <link rel="icon" type="image/x-icon" href="{% static 'favicon.ico' %}">
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    {% block extra_head %}{% endblock %}
+</head>
+<body class="bg-stone-50 text-stone-900 min-h-screen flex flex-col">
+    <!-- Header -->
+    <header class="bg-amber-800 text-white shadow-lg">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'biblioteca_home' %}" class="text-2xl font-bold tracking-tight hover:text-amber-200 transition">
+                📚 Mitos y Leyendas
+            </a>
+            <nav class="space-x-6 text-sm font-medium">
+                <a href="{% url 'home' %}" class="hover:text-amber-200 transition">Inicio</a>
+                <a href="{% url 'biblioteca_home' %}" class="hover:text-amber-200 transition">Biblioteca</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8 flex-grow">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-amber-900 text-amber-100 text-sm">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p>&copy; {% now "Y" %} Biblioteca de Mitos y Leyendas del Mundo</p>
+            <p class="mt-1 text-amber-300/70">Un recorrido por las tradiciones y relatos de 195 países.</p>
+        </div>
+    </footer>
+
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>
